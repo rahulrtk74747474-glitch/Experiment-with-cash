@@ -3,19 +3,18 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 28 Nov 2026 01:48 AM IST  
-**Symbols:** 10  
+**Last fetch:** 01 Dec 2026 04:59 AM IST  
+**Symbols:** 9  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | PARSVNATH | Parsvnath Developers Limited | 2.31 | 0.0 | 1512956.0 |
-| 2 | SHREYANIND | Shreyans Industries Limited | 110.54 | -0.52 | 3289.0 |
-| 3 | SHANKESH | SHANKESH | 72.72 | -0.52 | 1008497.0 |
-| 4 | BLEL | Behari Lal Engineering Ltd | 367.9 | -0.94 | 176593.0 |
-| 5 | CRISIL | Crisil Limited | 3925.8 | -1.29 | 73478.0 |
-| 6 | OSIAHYPER | Osia Hyper Retail Ltd | 1.63 | -1.81 | 20166.0 |
-| 7 | VALIANTLAB | Valiant Laboratories Ltd | 87.56 | -1.99 | 7058.0 |
-| 8 | ICDSLTD | ICDS Ltd | 40.18 | -2.0 | 254.0 |
-| 9 | LASA | Lasa Supergenerics Ltd | 3.81 | -4.99 | 272488.0 |
-| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 1140.0 |
+| 1 | CRISIL | Crisil Limited | 3925.4 | -0.01 | 55573.0 |
+| 2 | ICDSLTD | ICDS Ltd | 40.08 | -0.25 | 1478.0 |
+| 3 | DSFCL | DCM Shriram Fine Chemicals Ltd | 22.64 | -1.09 | 69405.0 |
+| 4 | GRMOVER | GRM Overseas Ltd | 75.58 | -1.49 | 1527877.0 |
+| 5 | OSIAHYPER | Osia Hyper Retail Ltd | 1.6 | -1.84 | 20000.0 |
+| 6 | VALIANTLAB | Valiant Laboratories Ltd | 84.73 | -3.23 | 356387.0 |
+| 7 | OSWALAGRO | Oswal Agro Mills Ltd | 30.23 | -4.12 | 265965.0 |
+| 8 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.85 | -4.64 | 150061.0 |
+| 9 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 912.0 |

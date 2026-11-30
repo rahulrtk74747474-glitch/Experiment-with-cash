@@ -1,90 +1,82 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-11-28T01:48:35.400999+05:30",
-  "count": 10,
+  "fetched_at": "2026-12-01T04:59:12.113792+05:30",
+  "count": 9,
   "rows": [
-    {
-      "symbol": "PARSVNATH",
-      "name": "Parsvnath Developers Limited",
-      "close": 2.31,
-      "change_pct": 0.0,
-      "volume": 1512956.0
-    },
-    {
-      "symbol": "SHREYANIND",
-      "name": "Shreyans Industries Limited",
-      "close": 110.54,
-      "change_pct": -0.52,
-      "volume": 3289.0
-    },
-    {
-      "symbol": "SHANKESH",
-      "name": "SHANKESH",
-      "close": 72.72,
-      "change_pct": -0.52,
-      "volume": 1008497.0
-    },
-    {
-      "symbol": "BLEL",
-      "name": "Behari Lal Engineering Ltd",
-      "close": 367.9,
-      "change_pct": -0.94,
-      "volume": 176593.0
-    },
     {
       "symbol": "CRISIL",
       "name": "Crisil Limited",
-      "close": 3925.8,
-      "change_pct": -1.29,
-      "volume": 73478.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.63,
-      "change_pct": -1.81,
-      "volume": 20166.0
-    },
-    {
-      "symbol": "VALIANTLAB",
-      "name": "Valiant Laboratories Ltd",
-      "close": 87.56,
-      "change_pct": -1.99,
-      "volume": 7058.0
+      "close": 3925.4,
+      "change_pct": -0.01,
+      "volume": 55573.0
     },
     {
       "symbol": "ICDSLTD",
       "name": "ICDS Ltd",
-      "close": 40.18,
-      "change_pct": -2.0,
-      "volume": 254.0
+      "close": 40.08,
+      "change_pct": -0.25,
+      "volume": 1478.0
     },
     {
-      "symbol": "LASA",
-      "name": "Lasa Supergenerics Ltd",
-      "close": 3.81,
-      "change_pct": -4.99,
-      "volume": 272488.0
+      "symbol": "DSFCL",
+      "name": "DCM Shriram Fine Chemicals Ltd",
+      "close": 22.64,
+      "change_pct": -1.09,
+      "volume": 69405.0
+    },
+    {
+      "symbol": "GRMOVER",
+      "name": "GRM Overseas Ltd",
+      "close": 75.58,
+      "change_pct": -1.49,
+      "volume": 1527877.0
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.6,
+      "change_pct": -1.84,
+      "volume": 20000.0
+    },
+    {
+      "symbol": "VALIANTLAB",
+      "name": "Valiant Laboratories Ltd",
+      "close": 84.73,
+      "change_pct": -3.23,
+      "volume": 356387.0
+    },
+    {
+      "symbol": "OSWALAGRO",
+      "name": "Oswal Agro Mills Ltd",
+      "close": 30.23,
+      "change_pct": -4.12,
+      "volume": 265965.0
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "close": 1.85,
+      "change_pct": -4.64,
+      "volume": 150061.0
     },
     {
       "symbol": "RAJVIR",
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 1140.0
+      "volume": 912.0
     }
   ],
   "symbols": [
-    "PARSVNATH",
-    "SHREYANIND",
-    "SHANKESH",
-    "BLEL",
     "CRISIL",
+    "ICDSLTD",
+    "DSFCL",
+    "GRMOVER",
     "OSIAHYPER",
     "VALIANTLAB",
-    "ICDSLTD",
-    "LASA",
+    "OSWALAGRO",
+    "CEREBRAINT",
     "RAJVIR"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
