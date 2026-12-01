@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
 **NSE session:** 2026-11-30  
-**Checked at (IST):** 01 Dec 2026 05:12 AM  
+**Checked at (IST):** 01 Dec 2026 05:32 AM  
 **Status:** partial  
 **Verified:** 12/16  
 
