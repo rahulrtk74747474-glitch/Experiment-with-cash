@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "session_date": "2026-12-01",
-  "checked_at": "2026-12-02T14:24:39.904187+05:30",
+  "checked_at": "2026-12-02T14:55:37.308422+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 15,
-    "verified": 8,
-    "missing": 7
+    "verified": 6,
+    "missing": 9
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
@@ -21,16 +21,6 @@
       "error": null
     },
     {
-      "symbol": "OSWALAGRO",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for OSWALAGRO"
-    },
-    {
       "symbol": "HOMEFIRST",
       "scanner_match": true,
       "held_position": false,
@@ -41,11 +31,11 @@
       "error": null
     },
     {
-      "symbol": "NDL",
+      "symbol": "OSWALAGRO",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 2.23,
+      "daily_close": 30.07,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-01T00:00:00+05:30",
       "error": null
@@ -71,14 +61,24 @@
       "error": null
     },
     {
+      "symbol": "NDL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for NDL"
+    },
+    {
       "symbol": "INTENTECH",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 54.49,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-01T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for INTENTECH"
     },
     {
       "symbol": "V2RETAIL",
@@ -128,7 +128,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One daily close request failed for DIL"
+      "error": "No exact NSE equity token found in instrument master for DIL"
     },
     {
       "symbol": "MORARJEE",
@@ -144,11 +144,11 @@
       "symbol": "GENSOL",
       "scanner_match": false,
       "held_position": true,
-      "status": "verified",
-      "daily_close": 9.54,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-01T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for GENSOL"
     },
     {
       "symbol": "NAGAFERT",
