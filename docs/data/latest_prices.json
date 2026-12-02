@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "session_date": "2026-12-01",
-  "checked_at": "2026-12-02T13:36:06.874603+05:30",
+  "checked_at": "2026-12-02T13:45:57.129316+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 14,
+    "total": 15,
     "verified": 4,
-    "missing": 10
+    "missing": 11
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
@@ -21,14 +21,24 @@
       "error": "Angel One daily close request failed for HOMEFIRST"
     },
     {
-      "symbol": "OSWALAGRO",
+      "symbol": "CRISIL",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 30.07,
+      "daily_close": 3929.8,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-01T00:00:00+05:30",
       "error": null
+    },
+    {
+      "symbol": "OSWALAGRO",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for OSWALAGRO"
     },
     {
       "symbol": "OSIAHYPER",
@@ -41,24 +51,24 @@
       "error": null
     },
     {
-      "symbol": "INTENTECH",
+      "symbol": "NDL",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 54.49,
+      "daily_close": 2.23,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-01T00:00:00+05:30",
       "error": null
     },
     {
-      "symbol": "NDL",
+      "symbol": "INTENTECH",
       "scanner_match": true,
       "held_position": false,
       "status": "missing",
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One daily close request failed for NDL"
+      "error": "Angel One daily close request failed for INTENTECH"
     },
     {
       "symbol": "INTERARCH",
@@ -124,21 +134,21 @@
       "symbol": "MORARJEE",
       "scanner_match": false,
       "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for MORARJEE"
+      "status": "verified",
+      "daily_close": 6.22,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-01T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "GENSOL",
       "scanner_match": false,
       "held_position": true,
-      "status": "verified",
-      "daily_close": 9.54,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-01T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for GENSOL"
     },
     {
       "symbol": "NAGAFERT",
