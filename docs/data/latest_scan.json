@@ -1,83 +1,59 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-01T05:51:06.176687+05:30",
-  "count": 9,
+  "fetched_at": "2026-12-02T13:36:06.874603+05:30",
+  "count": 6,
   "rows": [
     {
-      "symbol": "CRISIL",
-      "name": "Crisil Limited",
-      "close": 3925.4,
-      "change_pct": -0.01,
-      "volume": 55573.0
-    },
-    {
-      "symbol": "ICDSLTD",
-      "name": "ICDS Ltd",
-      "close": 40.08,
-      "change_pct": -0.25,
-      "volume": 1478.0
-    },
-    {
-      "symbol": "DSFCL",
-      "name": "DCM Shriram Fine Chemicals Ltd",
-      "close": 22.64,
-      "change_pct": -1.09,
-      "volume": 69405.0
-    },
-    {
-      "symbol": "GRMOVER",
-      "name": "GRM Overseas Ltd",
-      "close": 75.58,
-      "change_pct": -1.49,
-      "volume": 1527877.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.6,
-      "change_pct": -1.84,
-      "volume": 20000.0
-    },
-    {
-      "symbol": "VALIANTLAB",
-      "name": "Valiant Laboratories Ltd",
-      "close": 84.73,
-      "change_pct": -3.23,
-      "volume": 356387.0
+      "symbol": "HOMEFIRST",
+      "name": "Home First Finance Company India Ltd",
+      "close": 970.0,
+      "change_pct": -0.52,
+      "volume": 63633.0
     },
     {
       "symbol": "OSWALAGRO",
       "name": "Oswal Agro Mills Ltd",
-      "close": 30.23,
-      "change_pct": -4.12,
-      "volume": 265965.0
+      "close": 29.71,
+      "change_pct": -1.2,
+      "volume": 37574.0
     },
     {
-      "symbol": "CEREBRAINT",
-      "name": "Cerebra Integrated Technologies Limited",
-      "close": 1.85,
-      "change_pct": -4.64,
-      "volume": 150061.0
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.54,
+      "change_pct": -1.91,
+      "volume": 41422.0
     },
     {
-      "symbol": "RAJVIR",
-      "name": "Rajvir Industries Limited",
-      "close": 4.94,
-      "change_pct": -5.0,
-      "volume": 912.0
+      "symbol": "INTENTECH",
+      "name": "Intense Technologies Ltd",
+      "close": 53.14,
+      "change_pct": -2.48,
+      "volume": 218788.0
+    },
+    {
+      "symbol": "NDL",
+      "name": "Nandan Denim Limited",
+      "close": 2.17,
+      "change_pct": -2.69,
+      "volume": 1919907.0
+    },
+    {
+      "symbol": "INTERARCH",
+      "name": "Interarch Building Products Ltd",
+      "close": 309.0,
+      "change_pct": -3.24,
+      "volume": 232490.0
     }
   ],
   "symbols": [
-    "CRISIL",
-    "ICDSLTD",
-    "DSFCL",
-    "GRMOVER",
-    "OSIAHYPER",
-    "VALIANTLAB",
+    "HOMEFIRST",
     "OSWALAGRO",
-    "CEREBRAINT",
-    "RAJVIR"
+    "OSIAHYPER",
+    "INTENTECH",
+    "NDL",
+    "INTERARCH"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true

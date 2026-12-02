@@ -3,18 +3,15 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 01 Dec 2026 05:51 AM IST  
-**Symbols:** 9  
+**Last fetch:** 02 Dec 2026 01:36 PM IST  
+**Symbols:** 6  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | CRISIL | Crisil Limited | 3925.4 | -0.01 | 55573.0 |
-| 2 | ICDSLTD | ICDS Ltd | 40.08 | -0.25 | 1478.0 |
-| 3 | DSFCL | DCM Shriram Fine Chemicals Ltd | 22.64 | -1.09 | 69405.0 |
-| 4 | GRMOVER | GRM Overseas Ltd | 75.58 | -1.49 | 1527877.0 |
-| 5 | OSIAHYPER | Osia Hyper Retail Ltd | 1.6 | -1.84 | 20000.0 |
-| 6 | VALIANTLAB | Valiant Laboratories Ltd | 84.73 | -3.23 | 356387.0 |
-| 7 | OSWALAGRO | Oswal Agro Mills Ltd | 30.23 | -4.12 | 265965.0 |
-| 8 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.85 | -4.64 | 150061.0 |
-| 9 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 912.0 |
+| 1 | HOMEFIRST | Home First Finance Company India Ltd | 970.0 | -0.52 | 63633.0 |
+| 2 | OSWALAGRO | Oswal Agro Mills Ltd | 29.71 | -1.2 | 37574.0 |
+| 3 | OSIAHYPER | Osia Hyper Retail Ltd | 1.54 | -1.91 | 41422.0 |
+| 4 | INTENTECH | Intense Technologies Ltd | 53.14 | -2.48 | 218788.0 |
+| 5 | NDL | Nandan Denim Limited | 2.17 | -2.69 | 1919907.0 |
+| 6 | INTERARCH | Interarch Building Products Ltd | 309.0 | -3.24 | 232490.0 |
