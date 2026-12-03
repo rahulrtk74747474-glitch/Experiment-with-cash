@@ -1,8 +1,8 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-03T18:48:56.919451+05:30",
-  "count": 5,
+  "fetched_at": "2026-12-03T19:20:29.727948+05:30",
+  "count": 9,
   "rows": [
     {
       "symbol": "FIVESTAR",
@@ -12,17 +12,17 @@
       "volume": 833419.0
     },
     {
-      "symbol": "NDL",
-      "name": "Nandan Denim Limited",
-      "close": 2.14,
-      "change_pct": -1.38,
-      "volume": 2204550.0
+      "symbol": "TIJARIA",
+      "name": "Tijaria Polypipes Limited",
+      "close": 5.2,
+      "change_pct": -0.95,
+      "volume": 1622.0
     },
     {
       "symbol": "INTERARCH",
       "name": "Interarch Building Products Ltd",
-      "close": 306.15,
-      "change_pct": -1.43,
+      "close": 306.2,
+      "change_pct": -1.42,
       "volume": 266736.0
     },
     {
@@ -33,19 +33,51 @@
       "volume": 70205.0
     },
     {
+      "symbol": "AGASTYAEN",
+      "name": "Agastya Energy and Infrastructure Ltd",
+      "close": 40.81,
+      "change_pct": -1.99,
+      "volume": 13380.0
+    },
+    {
+      "symbol": "NDL",
+      "name": "Nandan Denim Limited",
+      "close": 2.12,
+      "change_pct": -2.3,
+      "volume": 2204550.0
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "close": 1.85,
+      "change_pct": -4.64,
+      "volume": 600244.0
+    },
+    {
       "symbol": "ELITECON",
       "name": "Elitecon International Ltd",
       "close": 3.34,
       "change_pct": -4.84,
       "volume": 1952045.0
+    },
+    {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "close": 4.94,
+      "change_pct": -5.0,
+      "volume": 1596.0
     }
   ],
   "symbols": [
     "FIVESTAR",
-    "NDL",
+    "TIJARIA",
     "INTERARCH",
     "OSIAHYPER",
-    "ELITECON"
+    "AGASTYAEN",
+    "NDL",
+    "CEREBRAINT",
+    "ELITECON",
+    "RAJVIR"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true

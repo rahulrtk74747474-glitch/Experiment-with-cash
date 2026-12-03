@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "session_date": "2026-12-03",
-  "checked_at": "2026-12-03T18:48:56.919451+05:30",
+  "checked_at": "2026-12-03T19:20:29.727948+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 13,
-    "verified": 8,
-    "missing": 5
+    "total": 16,
+    "verified": 10,
+    "missing": 6
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
@@ -21,11 +21,11 @@
       "error": null
     },
     {
-      "symbol": "NDL",
+      "symbol": "TIJARIA",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 2.14,
+      "daily_close": 5.2,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-03T00:00:00+05:30",
       "error": null
@@ -51,6 +51,36 @@
       "error": null
     },
     {
+      "symbol": "AGASTYAEN",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 40.81,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "NDL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 2.14,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "No exact NSE equity token found in instrument master for CEREBRAINT"
+    },
+    {
       "symbol": "ELITECON",
       "scanner_match": true,
       "held_position": false,
@@ -61,6 +91,16 @@
       "error": null
     },
     {
+      "symbol": "RAJVIR",
+      "scanner_match": true,
+      "held_position": true,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "No exact NSE equity token found in instrument master for RAJVIR"
+    },
+    {
       "symbol": "V2RETAIL",
       "scanner_match": false,
       "held_position": true,
@@ -69,16 +109,6 @@
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-03T00:00:00+05:30",
       "error": null
-    },
-    {
-      "symbol": "RAJVIR",
-      "scanner_match": false,
-      "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "No exact NSE equity token found in instrument master for RAJVIR"
     },
     {
       "symbol": "SETUINFRA",

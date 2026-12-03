@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-03
-- **Last attempted price check:** 2026-12-03T18:48:56.919451+05:30
-- **Prices independently verified:** 8/13
-- **Prices missing:** 5
+- **Last attempted price check:** 2026-12-03T19:20:29.727948+05:30
+- **Prices independently verified:** 10/16
+- **Prices missing:** 6
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -41,12 +41,15 @@
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
 | FIVESTAR | Yes | No | ₹375.95 | Verified |
-| NDL | Yes | No | ₹2.14 | Verified |
+| TIJARIA | Yes | No | ₹5.20 | Verified |
 | INTERARCH | Yes | No | ₹306.15 | Verified |
 | OSIAHYPER | Yes | No | ₹1.51 | Verified |
+| AGASTYAEN | Yes | No | ₹40.81 | Verified |
+| NDL | Yes | No | ₹2.14 | Verified |
+| CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | ELITECON | Yes | No | ₹3.34 | Verified |
+| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | V2RETAIL | No | Yes | ₹147.10 | Verified |
-| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-03; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-03; got 0 |
