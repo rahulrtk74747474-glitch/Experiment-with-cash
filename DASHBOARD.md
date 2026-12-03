@@ -4,10 +4,10 @@
 
 ## Price-update status
 
-- **Angel One observed NSE session:** 2026-12-01
-- **Last attempted price check:** 2026-12-02T14:55:37.308422+05:30
-- **Prices independently verified:** 6/15
-- **Prices missing:** 9
+- **Angel One observed NSE session:** 2026-12-03
+- **Last attempted price check:** 2026-12-03T18:13:25.752560+05:30
+- **Prices independently verified:** 8/13
+- **Prices missing:** 5
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -19,12 +19,12 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | — | — | — | **Price unavailable — previous quote stale** |
-| MORARJEE | 734 | ₹6.81 | — | — | — | **Price unavailable — previous quote stale** |
+| GENSOL | 516 | ₹9.68 | ₹9.27 | 2026-12-03 | ₹-211.56 | Verified |
+| MORARJEE | 734 | ₹6.81 | ₹6.63 | 2026-12-03 | ₹-132.12 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹145.78 | 2026-12-01 | ₹-187.11 | Verified |
+| V2RETAIL | 33 | ₹151.45 | ₹147.10 | 2026-12-03 | ₹-143.55 | Verified |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,20 +40,18 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| DSFCL | Yes | No | ₹22.34 | Verified |
-| HOMEFIRST | Yes | No | ₹975.10 | Verified |
-| OSWALAGRO | Yes | No | ₹30.07 | Verified |
-| OSIAHYPER | Yes | No | ₹1.57 | Verified |
-| INTERARCH | Yes | No | ₹319.35 | Verified |
-| NDL | Yes | No | — | Angel One daily close request failed for NDL |
-| INTENTECH | Yes | No | — | Angel One daily close request failed for INTENTECH |
-| V2RETAIL | No | Yes | ₹145.78 | Verified |
+| FIVESTAR | Yes | No | ₹375.95 | Verified |
+| NDL | Yes | No | ₹2.14 | Verified |
+| INTERARCH | Yes | No | ₹306.15 | Verified |
+| OSIAHYPER | Yes | No | ₹1.51 | Verified |
+| ELITECON | Yes | No | ₹3.34 | Verified |
+| V2RETAIL | No | Yes | ₹147.10 | Verified |
 | RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
-| SETUINFRA | No | Yes | — | Angel One daily close request failed for SETUINFRA |
+| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-03; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
-| MORARJEE | No | Yes | — | Angel One daily close request failed for MORARJEE |
-| GENSOL | No | Yes | — | Angel One daily close request failed for GENSOL |
+| MORARJEE | No | Yes | ₹6.63 | Verified |
+| GENSOL | No | Yes | ₹9.27 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
 
 ---

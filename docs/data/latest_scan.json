@@ -1,67 +1,51 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-02T14:55:37.308422+05:30",
-  "count": 7,
+  "fetched_at": "2026-12-03T18:13:25.752560+05:30",
+  "count": 5,
   "rows": [
     {
-      "symbol": "DSFCL",
-      "name": "DCM Shriram Fine Chemicals Ltd",
-      "close": 22.24,
-      "change_pct": -0.45,
-      "volume": 88965.0
-    },
-    {
-      "symbol": "HOMEFIRST",
-      "name": "Home First Finance Company India Ltd",
-      "close": 966.05,
-      "change_pct": -0.93,
-      "volume": 104763.0
-    },
-    {
-      "symbol": "OSWALAGRO",
-      "name": "Oswal Agro Mills Ltd",
-      "close": 29.51,
-      "change_pct": -1.86,
-      "volume": 43901.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.54,
-      "change_pct": -1.91,
-      "volume": 47861.0
-    },
-    {
-      "symbol": "INTERARCH",
-      "name": "Interarch Building Products Ltd",
-      "close": 311.05,
-      "change_pct": -2.6,
-      "volume": 307824.0
+      "symbol": "FIVESTAR",
+      "name": "Five-Star Business Finance Ltd",
+      "close": 375.95,
+      "change_pct": -0.07,
+      "volume": 833419.0
     },
     {
       "symbol": "NDL",
       "name": "Nandan Denim Limited",
-      "close": 2.15,
-      "change_pct": -3.59,
-      "volume": 2168899.0
+      "close": 2.14,
+      "change_pct": -1.38,
+      "volume": 2204550.0
     },
     {
-      "symbol": "INTENTECH",
-      "name": "Intense Technologies Ltd",
-      "close": 51.95,
-      "change_pct": -4.66,
-      "volume": 323016.0
+      "symbol": "INTERARCH",
+      "name": "Interarch Building Products Ltd",
+      "close": 306.15,
+      "change_pct": -1.43,
+      "volume": 266736.0
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.51,
+      "change_pct": -1.95,
+      "volume": 70205.0
+    },
+    {
+      "symbol": "ELITECON",
+      "name": "Elitecon International Ltd",
+      "close": 3.34,
+      "change_pct": -4.84,
+      "volume": 1952045.0
     }
   ],
   "symbols": [
-    "DSFCL",
-    "HOMEFIRST",
-    "OSWALAGRO",
-    "OSIAHYPER",
-    "INTERARCH",
+    "FIVESTAR",
     "NDL",
-    "INTENTECH"
+    "INTERARCH",
+    "OSIAHYPER",
+    "ELITECON"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
