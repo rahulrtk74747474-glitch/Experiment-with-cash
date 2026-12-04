@@ -1,63 +1,23 @@
 {
   "status": "partial",
-  "session_date": "2026-12-03",
-  "checked_at": "2026-12-03T19:20:29.727948+05:30",
+  "session_date": "2026-12-04",
+  "checked_at": "2026-12-05T00:45:40.461594+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 16,
-    "verified": 10,
+    "total": 17,
+    "verified": 11,
     "missing": 6
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
     {
-      "symbol": "FIVESTAR",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 375.95,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "TIJARIA",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 5.2,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
-      "error": null
-    },
-    {
       "symbol": "INTERARCH",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 306.15,
+      "daily_close": 314.25,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 1.51,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "AGASTYAEN",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 40.81,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {
@@ -65,9 +25,59 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 2.14,
+      "daily_close": 2.11,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "RAJESHEXPO",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 40.94,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "TIJARIA",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 5.15,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "FIVESTAR",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 370.8,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "AGASTYAEN",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 40.0,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1.48,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {
@@ -85,9 +95,9 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 3.34,
+      "daily_close": 3.18,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {
@@ -105,9 +115,9 @@
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 147.1,
+      "daily_close": 146.91,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {
@@ -118,7 +128,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-03; got 0"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-04; got 0"
     },
     {
       "symbol": "FCONSUMER",
@@ -138,16 +148,16 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-03; got 0"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-04; got 0"
     },
     {
       "symbol": "MORARJEE",
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 6.63,
+      "daily_close": 6.3,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {
@@ -155,9 +165,9 @@
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 9.27,
+      "daily_close": 9.42,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-03T00:00:00+05:30",
+      "candle_timestamp": "2026-12-04T00:00:00+05:30",
       "error": null
     },
     {

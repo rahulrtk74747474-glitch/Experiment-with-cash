@@ -1,80 +1,88 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-03T19:20:29.727948+05:30",
-  "count": 9,
+  "fetched_at": "2026-12-05T00:45:40.461594+05:30",
+  "count": 10,
   "rows": [
-    {
-      "symbol": "FIVESTAR",
-      "name": "Five-Star Business Finance Ltd",
-      "close": 375.95,
-      "change_pct": -0.07,
-      "volume": 833419.0
-    },
-    {
-      "symbol": "TIJARIA",
-      "name": "Tijaria Polypipes Limited",
-      "close": 5.2,
-      "change_pct": -0.95,
-      "volume": 1622.0
-    },
     {
       "symbol": "INTERARCH",
       "name": "Interarch Building Products Ltd",
-      "close": 306.2,
-      "change_pct": -1.42,
-      "volume": 266736.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.51,
-      "change_pct": -1.95,
-      "volume": 70205.0
-    },
-    {
-      "symbol": "AGASTYAEN",
-      "name": "Agastya Energy and Infrastructure Ltd",
-      "close": 40.81,
-      "change_pct": -1.99,
-      "volume": 13380.0
+      "close": 314.25,
+      "change_pct": 2.63,
+      "volume": 230774.0
     },
     {
       "symbol": "NDL",
       "name": "Nandan Denim Limited",
-      "close": 2.12,
-      "change_pct": -2.3,
-      "volume": 2204550.0
+      "close": 2.11,
+      "change_pct": -0.47,
+      "volume": 2820727.0
+    },
+    {
+      "symbol": "RAJESHEXPO",
+      "name": "Rajesh Exports Limited",
+      "close": 40.94,
+      "change_pct": -0.68,
+      "volume": 331915.0
+    },
+    {
+      "symbol": "TIJARIA",
+      "name": "Tijaria Polypipes Limited",
+      "close": 5.15,
+      "change_pct": -0.96,
+      "volume": 22634.0
+    },
+    {
+      "symbol": "FIVESTAR",
+      "name": "Five-Star Business Finance Ltd",
+      "close": 370.8,
+      "change_pct": -1.37,
+      "volume": 1749499.0
+    },
+    {
+      "symbol": "AGASTYAEN",
+      "name": "Agastya Energy and Infrastructure Ltd",
+      "close": 40.0,
+      "change_pct": -1.98,
+      "volume": 53183.0
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.48,
+      "change_pct": -1.99,
+      "volume": 41818.0
     },
     {
       "symbol": "CEREBRAINT",
       "name": "Cerebra Integrated Technologies Limited",
       "close": 1.85,
       "change_pct": -4.64,
-      "volume": 600244.0
+      "volume": 750305.0
     },
     {
       "symbol": "ELITECON",
       "name": "Elitecon International Ltd",
-      "close": 3.34,
-      "change_pct": -4.84,
-      "volume": 1952045.0
+      "close": 3.18,
+      "change_pct": -4.79,
+      "volume": 3947218.0
     },
     {
       "symbol": "RAJVIR",
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 1596.0
+      "volume": 1824.0
     }
   ],
   "symbols": [
-    "FIVESTAR",
-    "TIJARIA",
     "INTERARCH",
-    "OSIAHYPER",
-    "AGASTYAEN",
     "NDL",
+    "RAJESHEXPO",
+    "TIJARIA",
+    "FIVESTAR",
+    "AGASTYAEN",
+    "OSIAHYPER",
     "CEREBRAINT",
     "ELITECON",
     "RAJVIR"
