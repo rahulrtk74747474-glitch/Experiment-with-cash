@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 05 Dec 2026 01:11 AM IST  
+**Last fetch:** 05 Dec 2026 01:23 AM IST  
 **Symbols:** 10  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
@@ -18,4 +18,4 @@
 | 7 | OSIAHYPER | Osia Hyper Retail Ltd | 1.48 | -1.99 | 41818.0 |
 | 8 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.85 | -4.64 | 750305.0 |
 | 9 | ELITECON | Elitecon International Ltd | 3.18 | -4.79 | 3947218.0 |
-| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 2280.0 |
+| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 1824.0 |
