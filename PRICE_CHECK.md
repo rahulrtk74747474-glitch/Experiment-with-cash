@@ -2,29 +2,25 @@
 
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
-**NSE session:** 2026-12-04  
-**Checked at (IST):** 05 Dec 2026 01:23 AM  
+**NSE session:** 2026-12-07  
+**Checked at (IST):** 08 Dec 2026 05:24 AM  
 **Status:** partial  
-**Verified:** 12/17  
+**Verified:** 9/13  
 
 Chartink supplies stock symbols only. Prices below are Angel One daily candle closes, not an assumption that an order executed at that exact price.
 
 | Symbol | Scanner? | Held? | Angel daily close ₹ | Candle date/time | Status | Error |
 | --- | :---: | :---: | ---: | --- | --- | --- |
-| INTERARCH | Yes | No | 314.25 | 2026-12-04T00:00:00+05:30 | verified | — |
-| NDL | Yes | No | 2.11 | 2026-12-04T00:00:00+05:30 | verified | — |
-| RAJESHEXPO | Yes | No | 40.94 | 2026-12-04T00:00:00+05:30 | verified | — |
-| TIJARIA | Yes | No | 5.15 | 2026-12-04T00:00:00+05:30 | verified | — |
-| FIVESTAR | Yes | No | 370.8 | 2026-12-04T00:00:00+05:30 | verified | — |
-| AGASTYAEN | Yes | No | 40.0 | 2026-12-04T00:00:00+05:30 | verified | — |
-| OSIAHYPER | Yes | No | 1.48 | 2026-12-04T00:00:00+05:30 | verified | — |
-| CEREBRAINT | Yes | No | — | — | missing | No exact NSE equity token found in instrument master for CEREBRAINT |
-| ELITECON | Yes | No | 3.18 | 2026-12-04T00:00:00+05:30 | verified | — |
-| RAJVIR | Yes | Yes | — | — | missing | No exact NSE equity token found in instrument master for RAJVIR |
-| V2RETAIL | No | Yes | 146.91 | 2026-12-04T00:00:00+05:30 | verified | — |
-| SETUINFRA | No | Yes | 0.37 | 2026-12-04T00:00:00+05:30 | verified | — |
+| FIVESTAR | Yes | No | 368.8 | 2026-12-07T00:00:00+05:30 | verified | — |
+| OSIAHYPER | Yes | No | 1.46 | 2026-12-07T00:00:00+05:30 | verified | — |
+| AGASTYAEN | Yes | No | 39.2 | 2026-12-07T00:00:00+05:30 | verified | — |
+| INTERARCH | Yes | No | 303.9 | 2026-12-07T00:00:00+05:30 | verified | — |
+| CEREBRAINT | Yes | No | 1.76 | 2026-12-07T00:00:00+05:30 | verified | — |
+| RAJVIR | Yes | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for RAJVIR on 2026-12-07; got 0 |
+| V2RETAIL | No | Yes | 144.83 | 2026-12-07T00:00:00+05:30 | verified | — |
+| SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-07; got 0 |
 | FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for DIL |
-| MORARJEE | No | Yes | 6.3 | 2026-12-04T00:00:00+05:30 | verified | — |
-| GENSOL | No | Yes | 9.42 | 2026-12-04T00:00:00+05:30 | verified | — |
-| NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |
+| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-07; got 0 |
+| MORARJEE | No | Yes | 6.03 | 2026-12-07T00:00:00+05:30 | verified | — |
+| GENSOL | No | Yes | 9.14 | 2026-12-07T00:00:00+05:30 | verified | — |
+| NAGAFERT | No | Yes | 1.41 | 2026-12-07T00:00:00+05:30 | verified | — |
