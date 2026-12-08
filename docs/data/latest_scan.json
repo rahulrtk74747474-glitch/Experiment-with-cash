@@ -1,7 +1,7 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-08T05:33:45.608854+05:30",
+  "fetched_at": "2026-12-08T05:58:40.890577+05:30",
   "count": 6,
   "rows": [
     {
@@ -44,7 +44,7 @@
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 2052.0
+      "volume": 2508.0
     }
   ],
   "symbols": [
