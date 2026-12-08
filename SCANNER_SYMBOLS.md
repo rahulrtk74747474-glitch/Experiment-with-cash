@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 09 Dec 2026 03:51 AM IST  
+**Last fetch:** 09 Dec 2026 04:07 AM IST  
 **Symbols:** 10  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
@@ -18,4 +18,4 @@
 | 7 | AGASTYAEN | Agastya Energy and Infrastructure Ltd | 38.42 | -1.99 | 27398.0 |
 | 8 | SECURKLOUD | SecureKloud Technologies Ltd | 9.75 | -2.21 | 46773.0 |
 | 9 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.76 | -4.86 | 174108.0 |
-| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 2280.0 |
+| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 2736.0 |

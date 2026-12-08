@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-08
-- **Last attempted price check:** 2026-12-09T03:51:08.867909+05:30
-- **Prices independently verified:** 12/17
-- **Prices missing:** 5
+- **Last attempted price check:** 2026-12-09T04:07:42.605035+05:30
+- **Prices independently verified:** 11/17
+- **Prices missing:** 6
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -23,7 +23,7 @@
 | MORARJEE | 734 | ₹6.81 | ₹6.18 | 2026-12-08 | ₹-462.42 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
-| SETUINFRA | 11363 | ₹0.44 | ₹0.38 | 2026-12-08 | ₹-681.78 | Verified |
+| SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
 | V2RETAIL | 33 | ₹151.45 | ₹144.89 | 2026-12-08 | ₹-216.48 | Verified |
 
 ## Previous fully processed ledger (historical)
@@ -51,7 +51,7 @@
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | V2RETAIL | No | Yes | ₹144.89 | Verified |
-| SETUINFRA | No | Yes | ₹0.38 | Verified |
+| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-08; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
 | MORARJEE | No | Yes | ₹6.18 | Verified |
