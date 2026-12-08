@@ -5,7 +5,7 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-07
-- **Last attempted price check:** 2026-12-08T05:24:01.496087+05:30
+- **Last attempted price check:** 2026-12-08T05:33:45.608854+05:30
 - **Prices independently verified:** 9/13
 - **Prices missing:** 4
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
