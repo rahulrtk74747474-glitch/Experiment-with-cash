@@ -1,57 +1,89 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-08T06:17:04.289793+05:30",
-  "count": 6,
+  "fetched_at": "2026-12-09T03:28:54.957810+05:30",
+  "count": 10,
   "rows": [
     {
-      "symbol": "FIVESTAR",
-      "name": "Five-Star Business Finance Ltd",
-      "close": 368.8,
-      "change_pct": -0.54,
-      "volume": 443321.0
+      "symbol": "TMB",
+      "name": "Tamilnad Mercantile Bank Ltd",
+      "close": 752.15,
+      "change_pct": -1.14,
+      "volume": 215550.0
+    },
+    {
+      "symbol": "IIFL",
+      "name": "IIFL Finance Ltd",
+      "close": 533.55,
+      "change_pct": -1.33,
+      "volume": 2829411.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
-      "close": 1.46,
-      "change_pct": -1.35,
-      "volume": 95629.0
-    },
-    {
-      "symbol": "AGASTYAEN",
-      "name": "Agastya Energy and Infrastructure Ltd",
-      "close": 39.2,
-      "change_pct": -2.0,
-      "volume": 27266.0
+      "close": 1.44,
+      "change_pct": -1.37,
+      "volume": 39567.0
     },
     {
       "symbol": "INTERARCH",
       "name": "Interarch Building Products Ltd",
-      "close": 303.9,
-      "change_pct": -3.29,
-      "volume": 225626.0
+      "close": 298.25,
+      "change_pct": -1.86,
+      "volume": 187988.0
+    },
+    {
+      "symbol": "IMPEXFERRO",
+      "name": "Impex Ferro Tech Limited",
+      "close": 5.15,
+      "change_pct": -1.9,
+      "volume": 2.0
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India",
+      "close": 67.89,
+      "change_pct": -1.99,
+      "volume": 14218.0
+    },
+    {
+      "symbol": "AGASTYAEN",
+      "name": "Agastya Energy and Infrastructure Ltd",
+      "close": 38.42,
+      "change_pct": -1.99,
+      "volume": 27398.0
+    },
+    {
+      "symbol": "SECURKLOUD",
+      "name": "SecureKloud Technologies Ltd",
+      "close": 9.75,
+      "change_pct": -2.21,
+      "volume": 46773.0
     },
     {
       "symbol": "CEREBRAINT",
       "name": "Cerebra Integrated Technologies Limited",
       "close": 1.76,
       "change_pct": -4.86,
-      "volume": 87054.0
+      "volume": 174108.0
     },
     {
       "symbol": "RAJVIR",
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 2508.0
+      "volume": 2280.0
     }
   ],
   "symbols": [
-    "FIVESTAR",
+    "TMB",
+    "IIFL",
     "OSIAHYPER",
-    "AGASTYAEN",
     "INTERARCH",
+    "IMPEXFERRO",
+    "BHAGYANGR",
+    "AGASTYAEN",
+    "SECURKLOUD",
     "CEREBRAINT",
     "RAJVIR"
   ],
