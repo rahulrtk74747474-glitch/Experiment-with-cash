@@ -1,88 +1,88 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-09T04:07:42.605035+05:30",
+  "fetched_at": "2026-12-10T06:29:28.607055+05:30",
   "count": 10,
   "rows": [
     {
-      "symbol": "TMB",
-      "name": "Tamilnad Mercantile Bank Ltd",
-      "close": 752.15,
-      "change_pct": -1.14,
-      "volume": 215550.0
-    },
-    {
-      "symbol": "IIFL",
-      "name": "IIFL Finance Ltd",
-      "close": 533.55,
-      "change_pct": -1.33,
-      "volume": 2829411.0
+      "symbol": "FLEXITUFF",
+      "name": "Flexituff International Limited",
+      "close": 3.09,
+      "change_pct": -0.32,
+      "volume": 49277.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
-      "close": 1.44,
-      "change_pct": -1.37,
-      "volume": 39567.0
+      "close": 1.42,
+      "change_pct": -1.39,
+      "volume": 88013.0
     },
     {
-      "symbol": "INTERARCH",
-      "name": "Interarch Building Products Ltd",
-      "close": 298.25,
-      "change_pct": -1.86,
-      "volume": 187988.0
+      "symbol": "HOMEFIRST",
+      "name": "Home First Finance Company India Ltd",
+      "close": 930.15,
+      "change_pct": -1.91,
+      "volume": 212968.0
     },
     {
       "symbol": "IMPEXFERRO",
       "name": "Impex Ferro Tech Limited",
-      "close": 5.15,
-      "change_pct": -1.9,
-      "volume": 2.0
-    },
-    {
-      "symbol": "BHAGYANGR",
-      "name": "Bhagyanagar India",
-      "close": 67.89,
-      "change_pct": -1.99,
-      "volume": 14218.0
+      "close": 5.05,
+      "change_pct": -1.94,
+      "volume": 8802.0
     },
     {
       "symbol": "AGASTYAEN",
       "name": "Agastya Energy and Infrastructure Ltd",
-      "close": 38.42,
+      "close": 37.66,
+      "change_pct": -1.98,
+      "volume": 15768.0
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India",
+      "close": 66.54,
       "change_pct": -1.99,
-      "volume": 27398.0
+      "volume": 11201.0
+    },
+    {
+      "symbol": "TMB",
+      "name": "Tamilnad Mercantile Bank Ltd",
+      "close": 728.6,
+      "change_pct": -3.13,
+      "volume": 390437.0
     },
     {
       "symbol": "SECURKLOUD",
       "name": "SecureKloud Technologies Ltd",
-      "close": 9.75,
-      "change_pct": -2.21,
-      "volume": 46773.0
+      "close": 9.39,
+      "change_pct": -3.69,
+      "volume": 165524.0
     },
     {
       "symbol": "CEREBRAINT",
       "name": "Cerebra Integrated Technologies Limited",
       "close": 1.76,
       "change_pct": -4.86,
-      "volume": 174108.0
+      "volume": 261162.0
     },
     {
       "symbol": "RAJVIR",
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 2736.0
+      "volume": 2964.0
     }
   ],
   "symbols": [
-    "TMB",
-    "IIFL",
+    "FLEXITUFF",
     "OSIAHYPER",
-    "INTERARCH",
+    "HOMEFIRST",
     "IMPEXFERRO",
-    "BHAGYANGR",
     "AGASTYAEN",
+    "BHAGYANGR",
+    "TMB",
     "SECURKLOUD",
     "CEREBRAINT",
     "RAJVIR"

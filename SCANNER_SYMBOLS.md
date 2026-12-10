@@ -3,19 +3,19 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 09 Dec 2026 04:07 AM IST  
+**Last fetch:** 10 Dec 2026 06:29 AM IST  
 **Symbols:** 10  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | TMB | Tamilnad Mercantile Bank Ltd | 752.15 | -1.14 | 215550.0 |
-| 2 | IIFL | IIFL Finance Ltd | 533.55 | -1.33 | 2829411.0 |
-| 3 | OSIAHYPER | Osia Hyper Retail Ltd | 1.44 | -1.37 | 39567.0 |
-| 4 | INTERARCH | Interarch Building Products Ltd | 298.25 | -1.86 | 187988.0 |
-| 5 | IMPEXFERRO | Impex Ferro Tech Limited | 5.15 | -1.9 | 2.0 |
-| 6 | BHAGYANGR | Bhagyanagar India | 67.89 | -1.99 | 14218.0 |
-| 7 | AGASTYAEN | Agastya Energy and Infrastructure Ltd | 38.42 | -1.99 | 27398.0 |
-| 8 | SECURKLOUD | SecureKloud Technologies Ltd | 9.75 | -2.21 | 46773.0 |
-| 9 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.76 | -4.86 | 174108.0 |
-| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 2736.0 |
+| 1 | FLEXITUFF | Flexituff International Limited | 3.09 | -0.32 | 49277.0 |
+| 2 | OSIAHYPER | Osia Hyper Retail Ltd | 1.42 | -1.39 | 88013.0 |
+| 3 | HOMEFIRST | Home First Finance Company India Ltd | 930.15 | -1.91 | 212968.0 |
+| 4 | IMPEXFERRO | Impex Ferro Tech Limited | 5.05 | -1.94 | 8802.0 |
+| 5 | AGASTYAEN | Agastya Energy and Infrastructure Ltd | 37.66 | -1.98 | 15768.0 |
+| 6 | BHAGYANGR | Bhagyanagar India | 66.54 | -1.99 | 11201.0 |
+| 7 | TMB | Tamilnad Mercantile Bank Ltd | 728.6 | -3.13 | 390437.0 |
+| 8 | SECURKLOUD | SecureKloud Technologies Ltd | 9.39 | -3.69 | 165524.0 |
+| 9 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.76 | -4.86 | 261162.0 |
+| 10 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 2964.0 |

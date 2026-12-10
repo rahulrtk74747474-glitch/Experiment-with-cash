@@ -4,8 +4,8 @@
 
 ## Price-update status
 
-- **Angel One observed NSE session:** 2026-12-08
-- **Last attempted price check:** 2026-12-09T04:07:42.605035+05:30
+- **Angel One observed NSE session:** 2026-12-09
+- **Last attempted price check:** 2026-12-10T06:29:28.607055+05:30
 - **Prices independently verified:** 11/17
 - **Prices missing:** 6
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -19,12 +19,12 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | ₹9.16 | 2026-12-08 | ₹-268.32 | Verified |
-| MORARJEE | 734 | ₹6.81 | ₹6.18 | 2026-12-08 | ₹-462.42 | Verified |
+| GENSOL | 516 | ₹9.68 | ₹9.11 | 2026-12-09 | ₹-294.12 | Verified |
+| MORARJEE | 734 | ₹6.81 | ₹5.88 | 2026-12-09 | ₹-682.62 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹144.89 | 2026-12-08 | ₹-216.48 | Verified |
+| V2RETAIL | 33 | ₹151.45 | ₹143.15 | 2026-12-09 | ₹-273.90 | Verified |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,22 +40,22 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| TMB | Yes | No | ₹752.15 | Verified |
-| IIFL | Yes | No | ₹533.55 | Verified |
-| OSIAHYPER | Yes | No | ₹1.44 | Verified |
-| INTERARCH | Yes | No | ₹298.25 | Verified |
-| IMPEXFERRO | Yes | No | ₹5.15 | Verified |
-| BHAGYANGR | Yes | No | ₹67.89 | Verified |
-| AGASTYAEN | Yes | No | ₹38.42 | Verified |
-| SECURKLOUD | Yes | No | ₹9.75 | Verified |
+| FLEXITUFF | Yes | No | ₹3.09 | Verified |
+| OSIAHYPER | Yes | No | ₹1.42 | Verified |
+| HOMEFIRST | Yes | No | ₹930.15 | Verified |
+| IMPEXFERRO | Yes | No | ₹5.05 | Verified |
+| AGASTYAEN | Yes | No | ₹37.66 | Verified |
+| BHAGYANGR | Yes | No | ₹66.54 | Verified |
+| TMB | Yes | No | ₹728.60 | Verified |
+| SECURKLOUD | Yes | No | ₹9.39 | Verified |
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
-| V2RETAIL | No | Yes | ₹144.89 | Verified |
-| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-08; got 0 |
+| V2RETAIL | No | Yes | ₹143.15 | Verified |
+| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-09; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
-| MORARJEE | No | Yes | ₹6.18 | Verified |
-| GENSOL | No | Yes | ₹9.16 | Verified |
+| MORARJEE | No | Yes | ₹5.88 | Verified |
+| GENSOL | No | Yes | ₹9.11 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
 
 ---
