@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-10
-- **Last attempted price check:** 2026-12-11T09:09:23.452793+05:30
-- **Prices independently verified:** 13/19
-- **Prices missing:** 6
+- **Last attempted price check:** 2026-12-11T09:22:04.391921+05:30
+- **Prices independently verified:** 7/16
+- **Prices missing:** 9
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -19,7 +19,7 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | ₹9.04 | 2026-12-10 | ₹-330.24 | Verified |
+| GENSOL | 516 | ₹9.68 | — | — | — | **Price unavailable — previous quote stale** |
 | MORARJEE | 734 | ₹6.81 | ₹5.59 | 2026-12-10 | ₹-895.48 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
@@ -40,24 +40,21 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| INDIACEM | Yes | No | ₹286.00 | Verified |
-| TMB | Yes | No | ₹722.45 | Verified |
-| TIJARIA | Yes | No | ₹4.98 | Verified |
-| HOMEFIRST | Yes | No | ₹917.15 | Verified |
-| OSIAHYPER | Yes | No | ₹1.40 | Verified |
-| IMPEXFERRO | Yes | No | ₹4.95 | Verified |
-| AGASTYAEN | Yes | No | ₹36.91 | Verified |
-| BHAGYANGR | Yes | No | ₹65.21 | Verified |
-| FLEXITUFF | Yes | No | ₹2.96 | Verified |
-| CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
-| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SECURKLOUD | Yes | No | ₹8.82 | Verified |
+| HOMEFIRST | Yes | No | — | Angel One daily close request failed for HOMEFIRST |
+| INDIACEM | Yes | No | ₹286.00 | Verified |
+| MUTHOOTMF | Yes | No | — | Angel One daily close request failed for MUTHOOTMF |
+| GICHSGFIN | Yes | No | ₹123.41 | Verified |
+| ASIANENE | Yes | No | ₹313.00 | Verified |
+| OSIAHYPER | Yes | No | — | Angel One daily close request failed for OSIAHYPER |
+| FLEXITUFF | Yes | No | ₹2.96 | Verified |
 | V2RETAIL | No | Yes | ₹143.60 | Verified |
+| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-10; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-10; got 0 |
 | MORARJEE | No | Yes | ₹5.59 | Verified |
-| GENSOL | No | Yes | ₹9.04 | Verified |
+| GENSOL | No | Yes | — | Angel One daily close request failed for GENSOL |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
 
 ---
