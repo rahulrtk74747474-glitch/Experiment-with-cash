@@ -1,21 +1,21 @@
 {
   "status": "partial",
   "session_date": "2026-12-10",
-  "checked_at": "2026-12-11T09:22:04.391921+05:30",
+  "checked_at": "2026-12-11T09:51:00.647578+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 16,
-    "verified": 7,
+    "total": 13,
+    "verified": 4,
     "missing": 9
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
     {
-      "symbol": "SECURKLOUD",
+      "symbol": "MUTHOOTMF",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 8.82,
+      "daily_close": 149.1,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-10T00:00:00+05:30",
       "error": null
@@ -24,68 +24,38 @@
       "symbol": "HOMEFIRST",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for HOMEFIRST"
+      "status": "verified",
+      "daily_close": 917.15,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-10T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "INDIACEM",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 286.0,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-10T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for INDIACEM"
     },
     {
-      "symbol": "MUTHOOTMF",
+      "symbol": "SECURKLOUD",
       "scanner_match": true,
       "held_position": false,
       "status": "missing",
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One daily close request failed for MUTHOOTMF"
-    },
-    {
-      "symbol": "GICHSGFIN",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 123.41,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-10T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "ASIANENE",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 313.0,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-10T00:00:00+05:30",
-      "error": null
+      "error": "Angel One NSE ONE_DAY request rejected for SECURKLOUD"
     },
     {
       "symbol": "OSIAHYPER",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for OSIAHYPER"
-    },
-    {
-      "symbol": "FLEXITUFF",
-      "scanner_match": true,
-      "held_position": false,
       "status": "verified",
-      "daily_close": 2.96,
+      "daily_close": 1.4,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-10T00:00:00+05:30",
       "error": null
@@ -118,7 +88,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-10; got 0"
+      "error": "Angel One daily close request failed for SETUINFRA"
     },
     {
       "symbol": "FCONSUMER",
@@ -144,11 +114,11 @@
       "symbol": "MORARJEE",
       "scanner_match": false,
       "held_position": true,
-      "status": "verified",
-      "daily_close": 5.59,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-10T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for MORARJEE"
     },
     {
       "symbol": "GENSOL",

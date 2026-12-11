@@ -1,75 +1,51 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-11T09:22:04.391921+05:30",
-  "count": 8,
+  "fetched_at": "2026-12-11T09:51:00.647578+05:30",
+  "count": 5,
   "rows": [
     {
-      "symbol": "SECURKLOUD",
-      "name": "SecureKloud Technologies Ltd",
-      "close": 8.82,
-      "change_pct": 0.0,
-      "volume": 539.0
+      "symbol": "MUTHOOTMF",
+      "name": "Muthoot Microfin Ltd",
+      "close": 148.81,
+      "change_pct": -0.19,
+      "volume": 16425.0
     },
     {
       "symbol": "HOMEFIRST",
       "name": "Home First Finance Company India Ltd",
-      "close": 914.45,
-      "change_pct": -0.29,
-      "volume": 8776.0
+      "close": 911.25,
+      "change_pct": -0.64,
+      "volume": 19809.0
     },
     {
       "symbol": "INDIACEM",
       "name": "The India Cements Limited",
-      "close": 283.75,
-      "change_pct": -0.79,
-      "volume": 15712.0
+      "close": 282.25,
+      "change_pct": -1.31,
+      "volume": 39763.0
     },
     {
-      "symbol": "MUTHOOTMF",
-      "name": "Muthoot Microfin Ltd",
-      "close": 147.83,
-      "change_pct": -0.85,
-      "volume": 1945.0
-    },
-    {
-      "symbol": "GICHSGFIN",
-      "name": "Gic Housing Finance Limited",
-      "close": 122.35,
-      "change_pct": -0.86,
-      "volume": 877.0
-    },
-    {
-      "symbol": "ASIANENE",
-      "name": "Asian Energy Services Ltd",
-      "close": 309.9,
-      "change_pct": -0.99,
-      "volume": 1657.0
+      "symbol": "SECURKLOUD",
+      "name": "SecureKloud Technologies Ltd",
+      "close": 8.7,
+      "change_pct": -1.36,
+      "volume": 1774.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
       "close": 1.38,
       "change_pct": -1.43,
-      "volume": 2450.0
-    },
-    {
-      "symbol": "FLEXITUFF",
-      "name": "Flexituff International Limited",
-      "close": 2.82,
-      "change_pct": -4.73,
-      "volume": 12100.0
+      "volume": 20735.0
     }
   ],
   "symbols": [
-    "SECURKLOUD",
+    "MUTHOOTMF",
     "HOMEFIRST",
     "INDIACEM",
-    "MUTHOOTMF",
-    "GICHSGFIN",
-    "ASIANENE",
-    "OSIAHYPER",
-    "FLEXITUFF"
+    "SECURKLOUD",
+    "OSIAHYPER"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
