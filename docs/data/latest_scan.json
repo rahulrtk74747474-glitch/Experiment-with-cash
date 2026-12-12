@@ -1,50 +1,90 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-11T10:15:10.093848+05:30",
-  "count": 5,
+  "fetched_at": "2026-12-12T09:00:17.372838+05:30",
+  "count": 10,
   "rows": [
     {
       "symbol": "MUTHOOTMF",
       "name": "Muthoot Microfin Ltd",
-      "close": 149.0,
-      "change_pct": -0.07,
-      "volume": 20213.0
-    },
-    {
-      "symbol": "HOMEFIRST",
-      "name": "Home First Finance Company India Ltd",
-      "close": 911.2,
-      "change_pct": -0.65,
-      "volume": 27014.0
+      "close": 148.63,
+      "change_pct": -0.32,
+      "volume": 111531.0
     },
     {
       "symbol": "INDIACEM",
       "name": "The India Cements Limited",
-      "close": 282.75,
-      "change_pct": -1.14,
-      "volume": 51183.0
+      "close": 283.6,
+      "change_pct": -0.84,
+      "volume": 201879.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
       "close": 1.38,
       "change_pct": -1.43,
-      "volume": 21567.0
+      "volume": 79921.0
+    },
+    {
+      "symbol": "TIJARIA",
+      "name": "Tijaria Polypipes Limited",
+      "close": 4.9,
+      "change_pct": -1.61,
+      "volume": 3078.0
+    },
+    {
+      "symbol": "IMPEXFERRO",
+      "name": "Impex Ferro Tech Limited",
+      "close": 4.86,
+      "change_pct": -1.82,
+      "volume": 3301.0
+    },
+    {
+      "symbol": "AGASTYAEN",
+      "name": "Agastya Energy and Infrastructure Ltd",
+      "close": 36.18,
+      "change_pct": -1.98,
+      "volume": 23036.0
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India",
+      "close": 63.91,
+      "change_pct": -1.99,
+      "volume": 11372.0
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "close": 1.76,
+      "change_pct": -4.86,
+      "volume": 435270.0
+    },
+    {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "close": 4.94,
+      "change_pct": -5.0,
+      "volume": 3420.0
     },
     {
       "symbol": "SECURKLOUD",
       "name": "SecureKloud Technologies Ltd",
-      "close": 8.58,
-      "change_pct": -2.72,
-      "volume": 21429.0
+      "close": 8.02,
+      "change_pct": -9.07,
+      "volume": 210901.0
     }
   ],
   "symbols": [
     "MUTHOOTMF",
-    "HOMEFIRST",
     "INDIACEM",
     "OSIAHYPER",
+    "TIJARIA",
+    "IMPEXFERRO",
+    "AGASTYAEN",
+    "BHAGYANGR",
+    "CEREBRAINT",
+    "RAJVIR",
     "SECURKLOUD"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
