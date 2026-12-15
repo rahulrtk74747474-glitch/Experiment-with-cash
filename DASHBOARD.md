@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-14
-- **Last attempted price check:** 2026-12-15T14:04:22.343514+05:30
-- **Prices independently verified:** 9/16
-- **Prices missing:** 7
+- **Last attempted price check:** 2026-12-15T14:25:53.107638+05:30
+- **Prices independently verified:** 5/15
+- **Prices missing:** 10
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -24,7 +24,7 @@
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹136.67 | 2026-12-14 | ₹-487.74 | Verified |
+| V2RETAIL | 33 | ₹151.45 | — | — | — | **Price unavailable — previous quote stale** |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,19 +40,18 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| SECURKLOUD | Yes | No | ₹7.40 | Verified |
-| ADANIGREEN | Yes | No | ₹1,145.60 | Verified |
 | MOLDTKPAC | Yes | No | ₹300.10 | Verified |
-| APTUS | Yes | No | ₹166.74 | Verified |
+| ADANIGREEN | Yes | No | — | Angel One daily close request failed for ADANIGREEN |
+| APTUS | Yes | No | — | Angel One daily close request failed for APTUS |
 | INDIACEM | Yes | No | ₹278.90 | Verified |
 | OSIAHYPER | Yes | No | — | Angel One daily close request failed for OSIAHYPER |
-| TIJARIA | Yes | No | ₹4.70 | Verified |
-| PASHUPATI | Yes | No | — | Angel One daily close request failed for PASHUPATI |
-| V2RETAIL | No | Yes | ₹136.67 | Verified |
+| TIJARIA | Yes | No | — | Angel One daily close request failed for TIJARIA |
+| PASHUPATI | Yes | No | ₹20.76 | Verified |
+| V2RETAIL | No | Yes | — | Angel One daily close request failed for V2RETAIL |
 | RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Angel One daily close request failed for SETUINFRA |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-14; got 0 |
+| DIL | No | Yes | — | Angel One daily close request failed for DIL |
 | MORARJEE | No | Yes | ₹5.44 | Verified |
 | GENSOL | No | Yes | ₹8.91 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |

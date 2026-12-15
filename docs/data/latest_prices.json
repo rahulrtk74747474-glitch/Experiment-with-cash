@@ -1,35 +1,15 @@
 {
   "status": "partial",
   "session_date": "2026-12-14",
-  "checked_at": "2026-12-15T14:04:22.343514+05:30",
+  "checked_at": "2026-12-15T14:25:53.107638+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 16,
-    "verified": 9,
-    "missing": 7
+    "total": 15,
+    "verified": 5,
+    "missing": 10
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
-    {
-      "symbol": "SECURKLOUD",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 7.4,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-14T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "ADANIGREEN",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 1145.6,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-14T00:00:00+05:30",
-      "error": null
-    },
     {
       "symbol": "MOLDTKPAC",
       "scanner_match": true,
@@ -41,14 +21,24 @@
       "error": null
     },
     {
+      "symbol": "ADANIGREEN",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for ADANIGREEN"
+    },
+    {
       "symbol": "APTUS",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 166.74,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-14T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for APTUS"
     },
     {
       "symbol": "INDIACEM",
@@ -74,31 +64,31 @@
       "symbol": "TIJARIA",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 4.7,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-14T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for TIJARIA"
     },
     {
       "symbol": "PASHUPATI",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for PASHUPATI"
+      "status": "verified",
+      "daily_close": 20.76,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-14T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "V2RETAIL",
       "scanner_match": false,
       "held_position": true,
-      "status": "verified",
-      "daily_close": 136.67,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-14T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for V2RETAIL"
     },
     {
       "symbol": "RAJVIR",
@@ -138,7 +128,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-14; got 0"
+      "error": "Angel One daily close request failed for DIL"
     },
     {
       "symbol": "MORARJEE",
