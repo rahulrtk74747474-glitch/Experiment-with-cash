@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-14
-- **Last attempted price check:** 2026-12-15T13:17:33.736375+05:30
-- **Prices independently verified:** 7/15
-- **Prices missing:** 8
+- **Last attempted price check:** 2026-12-15T13:28:51.571904+05:30
+- **Prices independently verified:** 5/15
+- **Prices missing:** 10
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -19,12 +19,12 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | — | — | — | **Price unavailable — previous quote stale** |
-| MORARJEE | 734 | ₹6.81 | — | — | — | **Price unavailable — previous quote stale** |
+| GENSOL | 516 | ₹9.68 | ₹8.91 | 2026-12-14 | ₹-397.32 | Verified |
+| MORARJEE | 734 | ₹6.81 | ₹5.44 | 2026-12-14 | ₹-1,005.58 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹136.67 | 2026-12-14 | ₹-487.74 | Verified |
+| V2RETAIL | 33 | ₹151.45 | — | — | — | **Price unavailable — previous quote stale** |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,20 +40,20 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| SECURKLOUD | Yes | No | ₹7.40 | Verified |
+| SECURKLOUD | Yes | No | — | Angel One daily close request failed for SECURKLOUD |
 | MOLDTKPAC | Yes | No | ₹300.10 | Verified |
 | ADANIGREEN | Yes | No | ₹1,145.60 | Verified |
-| APTUS | Yes | No | ₹166.74 | Verified |
+| APTUS | Yes | No | — | Angel One daily close request failed for APTUS |
 | INDIACEM | Yes | No | ₹278.90 | Verified |
 | OSIAHYPER | Yes | No | — | Angel One daily close request failed for OSIAHYPER |
-| PASHUPATI | Yes | No | ₹20.76 | Verified |
-| V2RETAIL | No | Yes | ₹136.67 | Verified |
+| PASHUPATI | Yes | No | — | Angel One daily close request failed for PASHUPATI |
+| V2RETAIL | No | Yes | — | Angel One daily close request failed for V2RETAIL |
 | RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-14; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
-| MORARJEE | No | Yes | — | Angel One daily close request failed for MORARJEE |
-| GENSOL | No | Yes | — | Angel One daily close request failed for GENSOL |
+| DIL | No | Yes | — | Angel One daily close request failed for DIL |
+| MORARJEE | No | Yes | ₹5.44 | Verified |
+| GENSOL | No | Yes | ₹8.91 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
 
 ---
