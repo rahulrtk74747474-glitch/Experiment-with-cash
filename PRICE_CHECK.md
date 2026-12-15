@@ -2,29 +2,27 @@
 
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
-**NSE session:** 2026-12-11  
-**Checked at (IST):** 12 Dec 2026 10:00 AM  
+**NSE session:** 2026-12-14  
+**Checked at (IST):** 15 Dec 2026 01:17 PM  
 **Status:** partial  
-**Verified:** 11/17  
+**Verified:** 7/15  
 
 Chartink supplies stock symbols only. Prices below are Angel One daily candle closes, not an assumption that an order executed at that exact price.
 
 | Symbol | Scanner? | Held? | Angel daily close ₹ | Candle date/time | Status | Error |
 | --- | :---: | :---: | ---: | --- | --- | --- |
-| MUTHOOTMF | Yes | No | 148.63 | 2026-12-11T00:00:00+05:30 | verified | — |
-| INDIACEM | Yes | No | 283.6 | 2026-12-11T00:00:00+05:30 | verified | — |
-| OSIAHYPER | Yes | No | 1.38 | 2026-12-11T00:00:00+05:30 | verified | — |
-| TIJARIA | Yes | No | 4.9 | 2026-12-11T00:00:00+05:30 | verified | — |
-| IMPEXFERRO | Yes | No | 4.86 | 2026-12-11T00:00:00+05:30 | verified | — |
-| AGASTYAEN | Yes | No | 36.18 | 2026-12-11T00:00:00+05:30 | verified | — |
-| BHAGYANGR | Yes | No | 63.91 | 2026-12-11T00:00:00+05:30 | verified | — |
-| CEREBRAINT | Yes | No | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for CEREBRAINT on 2026-12-11; got 0 |
-| RAJVIR | Yes | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for RAJVIR on 2026-12-11; got 0 |
-| SECURKLOUD | Yes | No | 8.02 | 2026-12-11T00:00:00+05:30 | verified | — |
-| V2RETAIL | No | Yes | 140.81 | 2026-12-11T00:00:00+05:30 | verified | — |
-| SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-11; got 0 |
+| SECURKLOUD | Yes | No | 7.4 | 2026-12-14T00:00:00+05:30 | verified | — |
+| MOLDTKPAC | Yes | No | 300.1 | 2026-12-14T00:00:00+05:30 | verified | — |
+| ADANIGREEN | Yes | No | 1145.6 | 2026-12-14T00:00:00+05:30 | verified | — |
+| APTUS | Yes | No | 166.74 | 2026-12-14T00:00:00+05:30 | verified | — |
+| INDIACEM | Yes | No | 278.9 | 2026-12-14T00:00:00+05:30 | verified | — |
+| OSIAHYPER | Yes | No | — | — | missing | Angel One daily close request failed for OSIAHYPER |
+| PASHUPATI | Yes | No | 20.76 | 2026-12-14T00:00:00+05:30 | verified | — |
+| V2RETAIL | No | Yes | 136.67 | 2026-12-14T00:00:00+05:30 | verified | — |
+| RAJVIR | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for RAJVIR |
+| SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-14; got 0 |
 | FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-11; got 0 |
-| MORARJEE | No | Yes | 5.32 | 2026-12-11T00:00:00+05:30 | verified | — |
-| GENSOL | No | Yes | 9.13 | 2026-12-11T00:00:00+05:30 | verified | — |
-| NAGAFERT | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for NAGAFERT on 2026-12-11; got 0 |
+| DIL | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for DIL |
+| MORARJEE | No | Yes | — | — | missing | Angel One daily close request failed for MORARJEE |
+| GENSOL | No | Yes | — | — | missing | Angel One daily close request failed for GENSOL |
+| NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |
