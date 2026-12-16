@@ -1,83 +1,115 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-16T10:43:29.363906+05:30",
-  "count": 9,
+  "fetched_at": "2026-12-17T01:28:23.660515+05:30",
+  "count": 13,
   "rows": [
-    {
-      "symbol": "VMM",
-      "name": "Vishal Mega Mart Ltd",
-      "close": 78.95,
-      "change_pct": -0.38,
-      "volume": 4219591.0
-    },
     {
       "symbol": "APTUS",
       "name": "Aptus Value Housing Finance India Ltd",
-      "close": 163.95,
-      "change_pct": -0.45,
-      "volume": 489147.0
+      "close": 163.63,
+      "change_pct": -0.64,
+      "volume": 1829058.0
     },
     {
       "symbol": "DALBHARAT",
       "name": "Dalmia Bharat Limited",
-      "close": 1361.7,
-      "change_pct": -0.61,
-      "volume": 26038.0
+      "close": 1358.6,
+      "change_pct": -0.83,
+      "volume": 150164.0
     },
     {
-      "symbol": "DBEIL",
-      "name": "Deepak Builders & Engineers India Ltd",
-      "close": 5.23,
-      "change_pct": -0.76,
-      "volume": 40319.0
-    },
-    {
-      "symbol": "UFLEX",
-      "name": "Uflex Limited",
-      "close": 535.0,
-      "change_pct": -1.02,
-      "volume": 25374.0
+      "symbol": "VMM",
+      "name": "Vishal Mega Mart Ltd",
+      "close": 78.53,
+      "change_pct": -0.91,
+      "volume": 7932523.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
       "close": 1.32,
       "change_pct": -1.49,
-      "volume": 94971.0
+      "volume": 136814.0
     },
     {
-      "symbol": "INDIACEM",
-      "name": "The India Cements Limited",
-      "close": 270.95,
-      "change_pct": -1.54,
-      "volume": 64546.0
+      "symbol": "UFLEX",
+      "name": "Uflex Limited",
+      "close": 531.6,
+      "change_pct": -1.65,
+      "volume": 50945.0
+    },
+    {
+      "symbol": "IMPEXFERRO",
+      "name": "Impex Ferro Tech Limited",
+      "close": 4.77,
+      "change_pct": -1.85,
+      "volume": 189.0
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "name": "Bhagyanagar India",
+      "close": 60.17,
+      "change_pct": -1.99,
+      "volume": 8380.0
     },
     {
       "symbol": "BAJEL",
       "name": "Bajel Projects Ltd",
-      "close": 138.63,
-      "change_pct": -2.76,
-      "volume": 128599.0
+      "close": 139.02,
+      "change_pct": -2.48,
+      "volume": 374202.0
+    },
+    {
+      "symbol": "INDIACEM",
+      "name": "The India Cements Limited",
+      "close": 266.25,
+      "change_pct": -3.25,
+      "volume": 373420.0
+    },
+    {
+      "symbol": "SEPC",
+      "name": "SEPC Ltd",
+      "close": 3.45,
+      "change_pct": -3.36,
+      "volume": 9728924.0
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "close": 1.68,
+      "change_pct": -4.55,
+      "volume": 169536.0
     },
     {
       "symbol": "PASHUPATI",
       "name": "Pashupati Cotspin Ltd",
       "close": 18.75,
       "change_pct": -4.97,
-      "volume": 153166.0
+      "volume": 198218.0
+    },
+    {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "close": 4.94,
+      "change_pct": -5.0,
+      "volume": 4104.0
     }
   ],
   "symbols": [
-    "VMM",
     "APTUS",
     "DALBHARAT",
-    "DBEIL",
-    "UFLEX",
+    "VMM",
     "OSIAHYPER",
-    "INDIACEM",
+    "UFLEX",
+    "IMPEXFERRO",
+    "BHAGYANGR",
     "BAJEL",
-    "PASHUPATI"
+    "INDIACEM",
+    "SEPC",
+    "CEREBRAINT",
+    "PASHUPATI",
+    "RAJVIR"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
