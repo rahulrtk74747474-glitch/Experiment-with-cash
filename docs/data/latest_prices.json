@@ -1,15 +1,25 @@
 {
   "status": "partial",
   "session_date": "2026-12-15",
-  "checked_at": "2026-12-16T10:18:36.329065+05:30",
+  "checked_at": "2026-12-16T10:22:14.129043+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 18,
-    "verified": 4,
-    "missing": 14
+    "verified": 1,
+    "missing": 17
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
+    {
+      "symbol": "INDIACEM",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for INDIACEM"
+    },
     {
       "symbol": "VMM",
       "scanner_match": true,
@@ -19,26 +29,6 @@
       "source": null,
       "candle_timestamp": null,
       "error": "Angel One daily close request failed for VMM"
-    },
-    {
-      "symbol": "INDIACEM",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 275.2,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-15T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "DALBHARAT",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One daily close request failed for DALBHARAT"
     },
     {
       "symbol": "APTUS",
@@ -51,44 +41,54 @@
       "error": "Angel One daily close request failed for APTUS"
     },
     {
-      "symbol": "TVSHLTD",
+      "symbol": "DALBHARAT",
       "scanner_match": true,
       "held_position": false,
       "status": "missing",
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One daily close request failed for TVSHLTD"
+      "error": "Angel One daily close request failed for DALBHARAT"
+    },
+    {
+      "symbol": "TVSHLTD",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 12012.0,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-15T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "DBEIL",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 5.27,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-15T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for DBEIL"
     },
     {
       "symbol": "UFLEX",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 540.5,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-15T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for UFLEX"
     },
     {
       "symbol": "OSIAHYPER",
       "scanner_match": true,
       "held_position": false,
-      "status": "verified",
-      "daily_close": 1.34,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-15T00:00:00+05:30",
-      "error": null
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One daily close request failed for OSIAHYPER"
     },
     {
       "symbol": "BAJEL",
@@ -138,7 +138,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One daily close request failed for SETUINFRA"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-15; got 0"
     },
     {
       "symbol": "FCONSUMER",
@@ -158,7 +158,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-15; got 0"
+      "error": "Angel One daily close request failed for DIL"
     },
     {
       "symbol": "MORARJEE",

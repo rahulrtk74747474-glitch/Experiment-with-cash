@@ -1,36 +1,36 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-16T10:18:36.329065+05:30",
+  "fetched_at": "2026-12-16T10:22:14.129043+05:30",
   "count": 10,
   "rows": [
     {
-      "symbol": "VMM",
-      "name": "Vishal Mega Mart Ltd",
-      "close": 79.12,
-      "change_pct": -0.16,
-      "volume": 3801341.0
-    },
-    {
       "symbol": "INDIACEM",
       "name": "The India Cements Limited",
-      "close": 274.5,
-      "change_pct": -0.25,
-      "volume": 41699.0
+      "close": 274.65,
+      "change_pct": -0.2,
+      "volume": 46078.0
     },
     {
-      "symbol": "DALBHARAT",
-      "name": "Dalmia Bharat Limited",
-      "close": 1364.2,
-      "change_pct": -0.42,
-      "volume": 17386.0
+      "symbol": "VMM",
+      "name": "Vishal Mega Mart Ltd",
+      "close": 79.02,
+      "change_pct": -0.29,
+      "volume": 3898037.0
     },
     {
       "symbol": "APTUS",
       "name": "Aptus Value Housing Finance India Ltd",
-      "close": 163.92,
-      "change_pct": -0.47,
-      "volume": 380123.0
+      "close": 164.0,
+      "change_pct": -0.42,
+      "volume": 383077.0
+    },
+    {
+      "symbol": "DALBHARAT",
+      "name": "Dalmia Bharat Limited",
+      "close": 1364.0,
+      "change_pct": -0.44,
+      "volume": 19109.0
     },
     {
       "symbol": "TVSHLTD",
@@ -49,37 +49,37 @@
     {
       "symbol": "UFLEX",
       "name": "Uflex Limited",
-      "close": 533.8,
-      "change_pct": -1.24,
-      "volume": 24834.0
+      "close": 533.9,
+      "change_pct": -1.22,
+      "volume": 24939.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
       "close": 1.32,
       "change_pct": -1.49,
-      "volume": 89859.0
+      "volume": 90009.0
     },
     {
       "symbol": "BAJEL",
       "name": "Bajel Projects Ltd",
-      "close": 139.28,
-      "change_pct": -2.3,
-      "volume": 93856.0
+      "close": 138.71,
+      "change_pct": -2.7,
+      "volume": 98259.0
     },
     {
       "symbol": "PASHUPATI",
       "name": "Pashupati Cotspin Ltd",
       "close": 18.75,
       "change_pct": -4.97,
-      "volume": 148394.0
+      "volume": 149455.0
     }
   ],
   "symbols": [
-    "VMM",
     "INDIACEM",
-    "DALBHARAT",
+    "VMM",
     "APTUS",
+    "DALBHARAT",
     "TVSHLTD",
     "DBEIL",
     "UFLEX",
