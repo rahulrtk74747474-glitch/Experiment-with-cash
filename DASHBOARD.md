@@ -5,7 +5,7 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-16
-- **Last attempted price check:** 2026-12-17T01:32:22.404718+05:30
+- **Last attempted price check:** 2026-12-17T01:45:54.188343+05:30
 - **Prices independently verified:** 13/20
 - **Prices missing:** 7
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -52,11 +52,11 @@
 | SEPC | Yes | No | ₹3.45 | Verified |
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | PASHUPATI | Yes | No | ₹18.75 | Verified |
-| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | V2RETAIL | No | Yes | ₹137.86 | Verified |
+| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-16; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-16; got 0 |
+| DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
 | MORARJEE | No | Yes | ₹4.92 | Verified |
 | GENSOL | No | Yes | ₹9.19 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |

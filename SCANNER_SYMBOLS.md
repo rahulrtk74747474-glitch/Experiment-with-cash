@@ -3,8 +3,8 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 17 Dec 2026 01:32 AM IST  
-**Symbols:** 13  
+**Last fetch:** 17 Dec 2026 01:45 AM IST  
+**Symbols:** 12  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
@@ -21,4 +21,3 @@
 | 10 | SEPC | SEPC Ltd | 3.45 | -3.36 | 9728924.0 |
 | 11 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.68 | -4.55 | 169536.0 |
 | 12 | PASHUPATI | Pashupati Cotspin Ltd | 18.75 | -4.97 | 198218.0 |
-| 13 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 4104.0 |
