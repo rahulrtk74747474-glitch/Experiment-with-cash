@@ -1,93 +1,63 @@
 {
   "status": "partial",
-  "session_date": "2026-12-16",
-  "checked_at": "2026-12-17T01:55:18.466324+05:30",
+  "session_date": "2026-12-17",
+  "checked_at": "2026-12-17T22:13:43.099515+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 20,
-    "verified": 13,
-    "missing": 7
+    "total": 23,
+    "verified": 17,
+    "missing": 6
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
-    {
-      "symbol": "APTUS",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 163.63,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "DALBHARAT",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 1358.6,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "VMM",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 78.53,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
-      "error": null
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 1.32,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
-      "error": null
-    },
     {
       "symbol": "UFLEX",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 531.6,
+      "daily_close": 530.55,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
-      "symbol": "IMPEXFERRO",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for IMPEXFERRO on 2026-12-16; got 0"
-    },
-    {
-      "symbol": "BHAGYANGR",
+      "symbol": "MUTHOOTMF",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 60.17,
+      "daily_close": 145.64,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
-      "symbol": "BAJEL",
+      "symbol": "CONFIPET",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 139.02,
+      "daily_close": 56.97,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "DBEIL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 5.26,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "APTECHT",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 70.3,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
@@ -95,19 +65,59 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 266.25,
+      "daily_close": 263.25,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
-      "symbol": "SEPC",
+      "symbol": "OSIAHYPER",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 3.45,
+      "daily_close": 1.3,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1112.8,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "IMPEXFERRO",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 4.68,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "BHAGYANGR",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 58.97,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "DALBHARAT",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1331.2,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
@@ -121,13 +131,23 @@
       "error": "No exact NSE equity token found in instrument master for CEREBRAINT"
     },
     {
+      "symbol": "SEPC",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 3.28,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
       "symbol": "PASHUPATI",
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 18.75,
+      "daily_close": 17.82,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
@@ -141,13 +161,23 @@
       "error": "No exact NSE equity token found in instrument master for RAJVIR"
     },
     {
+      "symbol": "SUVIDHAA",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 0.97,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
+    },
+    {
       "symbol": "V2RETAIL",
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 137.86,
+      "daily_close": 133.11,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
@@ -158,7 +188,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-16; got 0"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-17; got 0"
     },
     {
       "symbol": "FCONSUMER",
@@ -178,16 +208,16 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-16; got 0"
+      "error": "No exact NSE equity token found in instrument master for DIL"
     },
     {
       "symbol": "MORARJEE",
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 4.92,
+      "daily_close": 4.79,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
@@ -195,9 +225,9 @@
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 9.19,
+      "daily_close": 9.01,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-16T00:00:00+05:30",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
       "error": null
     },
     {
