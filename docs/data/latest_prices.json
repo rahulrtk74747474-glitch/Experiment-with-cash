@@ -1,12 +1,12 @@
 {
   "status": "partial",
   "session_date": "2026-12-17",
-  "checked_at": "2026-12-17T22:13:43.099515+05:30",
+  "checked_at": "2026-12-17T22:26:46.663147+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 23,
-    "verified": 17,
-    "missing": 6
+    "verified": 18,
+    "missing": 5
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
@@ -151,16 +151,6 @@
       "error": null
     },
     {
-      "symbol": "RAJVIR",
-      "scanner_match": true,
-      "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "No exact NSE equity token found in instrument master for RAJVIR"
-    },
-    {
       "symbol": "SUVIDHAA",
       "scanner_match": true,
       "held_position": false,
@@ -181,14 +171,24 @@
       "error": null
     },
     {
-      "symbol": "SETUINFRA",
+      "symbol": "RAJVIR",
       "scanner_match": false,
       "held_position": true,
       "status": "missing",
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-17; got 0"
+      "error": "No exact NSE equity token found in instrument master for RAJVIR"
+    },
+    {
+      "symbol": "SETUINFRA",
+      "scanner_match": false,
+      "held_position": true,
+      "status": "verified",
+      "daily_close": 0.34,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-17T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "FCONSUMER",
@@ -208,7 +208,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "No exact NSE equity token found in instrument master for DIL"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-17; got 0"
     },
     {
       "symbol": "MORARJEE",

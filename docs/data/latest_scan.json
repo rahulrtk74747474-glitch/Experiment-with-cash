@@ -1,8 +1,8 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-17T22:13:43.099515+05:30",
-  "count": 16,
+  "fetched_at": "2026-12-17T22:26:46.663147+05:30",
+  "count": 15,
   "rows": [
     {
       "symbol": "UFLEX",
@@ -103,13 +103,6 @@
       "volume": 68210.0
     },
     {
-      "symbol": "RAJVIR",
-      "name": "Rajvir Industries Limited",
-      "close": 4.94,
-      "change_pct": -5.0,
-      "volume": 4332.0
-    },
-    {
       "symbol": "SUVIDHAA",
       "name": "Suvidhaa Infoserve Ltd",
       "close": 0.97,
@@ -132,7 +125,6 @@
     "CEREBRAINT",
     "SEPC",
     "PASHUPATI",
-    "RAJVIR",
     "SUVIDHAA"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",

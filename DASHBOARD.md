@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-17
-- **Last attempted price check:** 2026-12-17T22:13:43.099515+05:30
-- **Prices independently verified:** 17/23
-- **Prices missing:** 6
+- **Last attempted price check:** 2026-12-17T22:26:46.663147+05:30
+- **Prices independently verified:** 18/23
+- **Prices missing:** 5
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -23,7 +23,7 @@
 | MORARJEE | 734 | ₹6.81 | ₹4.79 | 2026-12-17 | ₹-1,482.68 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
-| SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
+| SETUINFRA | 11363 | ₹0.44 | ₹0.34 | 2026-12-17 | ₹-1,136.30 | Verified |
 | V2RETAIL | 33 | ₹151.45 | ₹133.11 | 2026-12-17 | ₹-605.22 | Verified |
 
 ## Previous fully processed ledger (historical)
@@ -54,12 +54,12 @@
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | SEPC | Yes | No | ₹3.28 | Verified |
 | PASHUPATI | Yes | No | ₹17.82 | Verified |
-| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SUVIDHAA | Yes | No | ₹0.97 | Verified |
 | V2RETAIL | No | Yes | ₹133.11 | Verified |
-| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-17; got 0 |
+| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
+| SETUINFRA | No | Yes | ₹0.34 | Verified |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
+| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-17; got 0 |
 | MORARJEE | No | Yes | ₹4.79 | Verified |
 | GENSOL | No | Yes | ₹9.01 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
