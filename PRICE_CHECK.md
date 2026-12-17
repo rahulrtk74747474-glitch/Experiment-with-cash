@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
 **NSE session:** 2026-12-17  
-**Checked at (IST):** 17 Dec 2026 10:42 PM  
+**Checked at (IST):** 17 Dec 2026 10:50 PM  
 **Status:** partial  
 **Verified:** 17/23  
 
@@ -25,12 +25,12 @@ Chartink supplies stock symbols only. Prices below are Angel One daily candle cl
 | CEREBRAINT | Yes | No | — | — | missing | No exact NSE equity token found in instrument master for CEREBRAINT |
 | SEPC | Yes | No | 3.28 | 2026-12-17T00:00:00+05:30 | verified | — |
 | PASHUPATI | Yes | No | 17.82 | 2026-12-17T00:00:00+05:30 | verified | — |
-| RAJVIR | Yes | Yes | — | — | missing | No exact NSE equity token found in instrument master for RAJVIR |
 | SUVIDHAA | Yes | No | 0.97 | 2026-12-17T00:00:00+05:30 | verified | — |
 | V2RETAIL | No | Yes | 133.11 | 2026-12-17T00:00:00+05:30 | verified | — |
+| RAJVIR | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-17; got 0 |
 | FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-17; got 0 |
+| DIL | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for DIL |
 | MORARJEE | No | Yes | 4.79 | 2026-12-17T00:00:00+05:30 | verified | — |
 | GENSOL | No | Yes | 9.01 | 2026-12-17T00:00:00+05:30 | verified | — |
 | NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |
