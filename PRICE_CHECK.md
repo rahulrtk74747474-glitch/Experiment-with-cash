@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
 **NSE session:** 2026-12-18  
-**Checked at (IST):** 18 Dec 2026 10:15 PM  
+**Checked at (IST):** 18 Dec 2026 10:25 PM  
 **Status:** partial  
 **Verified:** 12/19  
 
@@ -26,7 +26,7 @@ Chartink supplies stock symbols only. Prices below are Angel One daily candle cl
 | V2RETAIL | No | Yes | 130.91 | 2026-12-18T00:00:00+05:30 | verified | — |
 | SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-18; got 0 |
 | FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for DIL |
+| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-18; got 0 |
 | MORARJEE | No | Yes | 4.9 | 2026-12-18T00:00:00+05:30 | verified | — |
 | GENSOL | No | Yes | 8.91 | 2026-12-18T00:00:00+05:30 | verified | — |
 | NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |
