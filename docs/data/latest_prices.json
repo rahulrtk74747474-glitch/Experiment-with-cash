@@ -1,7 +1,7 @@
 {
   "status": "partial",
   "session_date": "2026-12-18",
-  "checked_at": "2026-12-18T22:00:38.984423+05:30",
+  "checked_at": "2026-12-18T22:15:14.197506+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 19,
@@ -111,6 +111,16 @@
       "error": null
     },
     {
+      "symbol": "RAJVIR",
+      "scanner_match": true,
+      "held_position": true,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "No exact NSE equity token found in instrument master for RAJVIR"
+    },
+    {
       "symbol": "TRUALT",
       "scanner_match": true,
       "held_position": false,
@@ -129,16 +139,6 @@
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-18T00:00:00+05:30",
       "error": null
-    },
-    {
-      "symbol": "RAJVIR",
-      "scanner_match": false,
-      "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "No exact NSE equity token found in instrument master for RAJVIR"
     },
     {
       "symbol": "SETUINFRA",

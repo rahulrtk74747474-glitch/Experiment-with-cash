@@ -5,7 +5,7 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-18
-- **Last attempted price check:** 2026-12-18T22:00:38.984423+05:30
+- **Last attempted price check:** 2026-12-18T22:15:14.197506+05:30
 - **Prices independently verified:** 12/19
 - **Prices missing:** 7
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -50,9 +50,9 @@
 | PVP | Yes | No | ₹38.03 | Verified |
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | PASHUPATI | Yes | No | ₹16.93 | Verified |
+| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | TRUALT | Yes | No | ₹236.80 | Verified |
 | V2RETAIL | No | Yes | ₹130.91 | Verified |
-| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-18; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |

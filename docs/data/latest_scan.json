@@ -1,8 +1,8 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-18T22:00:38.984423+05:30",
-  "count": 11,
+  "fetched_at": "2026-12-18T22:15:14.197506+05:30",
+  "count": 12,
   "rows": [
     {
       "symbol": "SINGERIND",
@@ -75,6 +75,13 @@
       "volume": 200649.0
     },
     {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "close": 4.94,
+      "change_pct": -5.0,
+      "volume": 4560.0
+    },
+    {
       "symbol": "TRUALT",
       "name": "TruAlt Bioenergy Ltd",
       "close": 236.8,
@@ -93,6 +100,7 @@
     "PVP",
     "CEREBRAINT",
     "PASHUPATI",
+    "RAJVIR",
     "TRUALT"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
