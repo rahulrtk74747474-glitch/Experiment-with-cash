@@ -1,115 +1,171 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-22T01:57:20.555145+05:30",
-  "count": 13,
+  "fetched_at": "2026-12-22T23:07:02.747432+05:30",
+  "count": 20,
   "rows": [
+    {
+      "symbol": "SINGERIND",
+      "name": "Singer India Ltd",
+      "close": 75.31,
+      "change_pct": -0.05,
+      "volume": 19716.0
+    },
+    {
+      "symbol": "AMBUJACEM",
+      "name": "Ambuja Cements Limited",
+      "close": 323.7,
+      "change_pct": -0.17,
+      "volume": 4255655.0
+    },
+    {
+      "symbol": "TERASOFT",
+      "name": "Tera Software Ltd",
+      "close": 236.7,
+      "change_pct": -0.8,
+      "volume": 5389.0
+    },
     {
       "symbol": "20MICRONS",
       "name": "20 Microns Limited",
-      "close": 165.88,
-      "change_pct": -1.01,
-      "volume": 52474.0
+      "close": 164.27,
+      "change_pct": -0.97,
+      "volume": 24222.0
     },
     {
-      "symbol": "BHARATCOAL",
-      "name": "Bharat Coking Coal Ltd",
-      "close": 28.24,
-      "change_pct": -1.5,
-      "volume": 3088456.0
+      "symbol": "PARSVNATH",
+      "name": "Parsvnath Developers Limited",
+      "close": 1.96,
+      "change_pct": -1.51,
+      "volume": 29522.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
-      "close": 1.26,
-      "change_pct": -1.56,
-      "volume": 464166.0
+      "close": 1.24,
+      "change_pct": -1.59,
+      "volume": 13981.0
+    },
+    {
+      "symbol": "GULPOLY",
+      "name": "Gulshan Polyols Limited",
+      "close": 138.54,
+      "change_pct": -1.66,
+      "volume": 62702.0
+    },
+    {
+      "symbol": "APTUS",
+      "name": "Aptus Value Housing Finance India Ltd",
+      "close": 155.34,
+      "change_pct": -1.7,
+      "volume": 2496660.0
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "name": "Prince Pipes & Fittings Ltd",
+      "close": 247.25,
+      "change_pct": -1.96,
+      "volume": 119337.0
+    },
+    {
+      "symbol": "ORIENTCEM",
+      "name": "Orient Cement Limited",
+      "close": 103.44,
+      "change_pct": -1.96,
+      "volume": 512535.0
     },
     {
       "symbol": "IMPEXFERRO",
       "name": "Impex Ferro Tech Limited",
-      "close": 4.59,
-      "change_pct": -1.92,
-      "volume": 43.0
+      "close": 4.5,
+      "change_pct": -1.96,
+      "volume": 10.0
     },
     {
       "symbol": "BHAGYANGR",
       "name": "Bhagyanagar India",
-      "close": 56.65,
+      "close": 55.52,
       "change_pct": -1.99,
-      "volume": 7086.0
+      "volume": 6313.0
     },
     {
-      "symbol": "SINGERIND",
-      "name": "Singer India Ltd",
-      "close": 75.35,
-      "change_pct": -2.5,
-      "volume": 62646.0
+      "symbol": "TURTLEMINT",
+      "name": "Turtlemint Fintech Solutions Ltd",
+      "close": 54.82,
+      "change_pct": -2.09,
+      "volume": 513206.0
     },
     {
-      "symbol": "SEPC",
-      "name": "SEPC Ltd",
-      "close": 3.18,
-      "change_pct": -2.75,
-      "volume": 6478100.0
+      "symbol": "ARSSBL",
+      "name": "Anand Rathi Share & Stock Brokers Ltd",
+      "close": 427.5,
+      "change_pct": -2.22,
+      "volume": 157118.0
     },
     {
-      "symbol": "ATLANTAA",
-      "name": "Atlantaa Ltd",
-      "close": 29.86,
-      "change_pct": -3.24,
-      "volume": 15298.0
-    },
-    {
-      "symbol": "JYOTISTRUC",
-      "name": "Jyoti Structures Limited",
-      "close": 9.62,
-      "change_pct": -3.61,
-      "volume": 4472909.0
-    },
-    {
-      "symbol": "TRUALT",
-      "name": "TruAlt Bioenergy Ltd",
-      "close": 226.35,
-      "change_pct": -4.41,
-      "volume": 221939.0
+      "symbol": "INDIAGLYCO",
+      "name": "India Glycols Limited",
+      "close": 236.15,
+      "change_pct": -4.64,
+      "volume": 342263.0
     },
     {
       "symbol": "CEREBRAINT",
       "name": "Cerebra Integrated Technologies Limited",
       "close": 1.6,
       "change_pct": -4.76,
-      "volume": 31956.0
+      "volume": 63912.0
     },
     {
-      "symbol": "PVP",
-      "name": "Pvp Ventures Limited",
-      "close": 36.2,
-      "change_pct": -4.81,
-      "volume": 444748.0
+      "symbol": "JYOTISTRUC",
+      "name": "Jyoti Structures Limited",
+      "close": 9.16,
+      "change_pct": -4.78,
+      "volume": 9394682.0
     },
     {
       "symbol": "PASHUPATI",
       "name": "Pashupati Cotspin Ltd",
-      "close": 16.09,
-      "change_pct": -4.96,
-      "volume": 234952.0
+      "close": 15.29,
+      "change_pct": -4.97,
+      "volume": 305491.0
+    },
+    {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "close": 4.94,
+      "change_pct": -5.0,
+      "volume": 5016.0
+    },
+    {
+      "symbol": "FISCHER",
+      "name": "Fischer Medical Ventures Ltd",
+      "close": 19.11,
+      "change_pct": -5.82,
+      "volume": 1221559.0
     }
   ],
   "symbols": [
+    "SINGERIND",
+    "AMBUJACEM",
+    "TERASOFT",
     "20MICRONS",
-    "BHARATCOAL",
+    "PARSVNATH",
     "OSIAHYPER",
+    "GULPOLY",
+    "APTUS",
+    "PRINCEPIPE",
+    "ORIENTCEM",
     "IMPEXFERRO",
     "BHAGYANGR",
-    "SINGERIND",
-    "SEPC",
-    "ATLANTAA",
-    "JYOTISTRUC",
-    "TRUALT",
+    "TURTLEMINT",
+    "ARSSBL",
+    "INDIAGLYCO",
     "CEREBRAINT",
-    "PVP",
-    "PASHUPATI"
+    "JYOTISTRUC",
+    "PASHUPATI",
+    "RAJVIR",
+    "FISCHER"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
