@@ -1,171 +1,147 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-22T23:46:03.711195+05:30",
-  "count": 20,
+  "fetched_at": "2026-12-23T22:58:17.188446+05:30",
+  "count": 17,
   "rows": [
+    {
+      "symbol": "ELLEN",
+      "name": "ELLEN",
+      "close": 245.95,
+      "change_pct": -0.04,
+      "volume": 244267.0
+    },
+    {
+      "symbol": "DREAMFOLKS",
+      "name": "Dreamfolks Services Ltd",
+      "close": 55.12,
+      "change_pct": -0.49,
+      "volume": 46189.0
+    },
+    {
+      "symbol": "TURTLEMINT",
+      "name": "Turtlemint Fintech Solutions Ltd",
+      "close": 54.54,
+      "change_pct": -0.51,
+      "volume": 100727.0
+    },
+    {
+      "symbol": "3IINFOLTD",
+      "name": "3i Infotech Ltd",
+      "close": 15.77,
+      "change_pct": -0.88,
+      "volume": 99266.0
+    },
     {
       "symbol": "SINGERIND",
       "name": "Singer India Ltd",
-      "close": 75.31,
-      "change_pct": -0.05,
-      "volume": 19716.0
-    },
-    {
-      "symbol": "AMBUJACEM",
-      "name": "Ambuja Cements Limited",
-      "close": 323.7,
-      "change_pct": -0.17,
-      "volume": 4255655.0
-    },
-    {
-      "symbol": "TERASOFT",
-      "name": "Tera Software Ltd",
-      "close": 236.7,
-      "change_pct": -0.8,
-      "volume": 5389.0
-    },
-    {
-      "symbol": "20MICRONS",
-      "name": "20 Microns Limited",
-      "close": 164.27,
-      "change_pct": -0.97,
-      "volume": 24222.0
+      "close": 74.61,
+      "change_pct": -0.93,
+      "volume": 52757.0
     },
     {
       "symbol": "PARSVNATH",
       "name": "Parsvnath Developers Limited",
-      "close": 1.96,
-      "change_pct": -1.51,
-      "volume": 29522.0
+      "close": 1.93,
+      "change_pct": -1.53,
+      "volume": 21180.0
+    },
+    {
+      "symbol": "TERASOFT",
+      "name": "Tera Software Ltd",
+      "close": 232.9,
+      "change_pct": -1.61,
+      "volume": 4226.0
     },
     {
       "symbol": "OSIAHYPER",
       "name": "Osia Hyper Retail Ltd",
-      "close": 1.24,
-      "change_pct": -1.59,
-      "volume": 13981.0
+      "close": 1.22,
+      "change_pct": -1.61,
+      "volume": 16426.0
     },
     {
-      "symbol": "GULPOLY",
-      "name": "Gulshan Polyols Limited",
-      "close": 138.54,
-      "change_pct": -1.66,
-      "volume": 62702.0
-    },
-    {
-      "symbol": "APTUS",
-      "name": "Aptus Value Housing Finance India Ltd",
-      "close": 155.34,
-      "change_pct": -1.7,
-      "volume": 2496660.0
-    },
-    {
-      "symbol": "PRINCEPIPE",
-      "name": "Prince Pipes & Fittings Ltd",
-      "close": 247.25,
-      "change_pct": -1.96,
-      "volume": 119337.0
-    },
-    {
-      "symbol": "ORIENTCEM",
-      "name": "Orient Cement Limited",
-      "close": 103.44,
-      "change_pct": -1.96,
-      "volume": 512535.0
+      "symbol": "GVKPIL",
+      "name": "Gvk Power & Infrastructure Limited",
+      "close": 1.8,
+      "change_pct": -1.64,
+      "volume": 639869.0
     },
     {
       "symbol": "IMPEXFERRO",
       "name": "Impex Ferro Tech Limited",
       "close": 4.5,
       "change_pct": -1.96,
-      "volume": 10.0
+      "volume": 20.0
     },
     {
       "symbol": "BHAGYANGR",
       "name": "Bhagyanagar India",
-      "close": 55.52,
-      "change_pct": -1.99,
-      "volume": 6313.0
+      "close": 54.41,
+      "change_pct": -2.0,
+      "volume": 8848.0
     },
     {
-      "symbol": "TURTLEMINT",
-      "name": "Turtlemint Fintech Solutions Ltd",
-      "close": 54.82,
-      "change_pct": -2.09,
-      "volume": 513206.0
+      "symbol": "DBEIL",
+      "name": "Deepak Builders & Engineers India Ltd",
+      "close": 4.92,
+      "change_pct": -3.34,
+      "volume": 249037.0
     },
     {
-      "symbol": "ARSSBL",
-      "name": "Anand Rathi Share & Stock Brokers Ltd",
-      "close": 427.5,
-      "change_pct": -2.22,
-      "volume": 157118.0
-    },
-    {
-      "symbol": "INDIAGLYCO",
-      "name": "India Glycols Limited",
-      "close": 236.15,
-      "change_pct": -4.64,
-      "volume": 342263.0
+      "symbol": "REPL",
+      "name": "Rudrabhishek Enterprises Ltd",
+      "close": 41.53,
+      "change_pct": -3.64,
+      "volume": 13790.0
     },
     {
       "symbol": "CEREBRAINT",
       "name": "Cerebra Integrated Technologies Limited",
       "close": 1.6,
       "change_pct": -4.76,
-      "volume": 63912.0
+      "volume": 95868.0
     },
     {
-      "symbol": "JYOTISTRUC",
-      "name": "Jyoti Structures Limited",
-      "close": 9.16,
-      "change_pct": -4.78,
-      "volume": 9394682.0
+      "symbol": "ORIENTALTL",
+      "name": "Oriental Trimex Limited",
+      "close": 3.72,
+      "change_pct": -4.86,
+      "volume": 223658.0
     },
     {
       "symbol": "PASHUPATI",
       "name": "Pashupati Cotspin Ltd",
-      "close": 15.29,
+      "close": 14.53,
       "change_pct": -4.97,
-      "volume": 305491.0
+      "volume": 5673464.0
     },
     {
       "symbol": "RAJVIR",
       "name": "Rajvir Industries Limited",
       "close": 4.94,
       "change_pct": -5.0,
-      "volume": 5016.0
-    },
-    {
-      "symbol": "FISCHER",
-      "name": "Fischer Medical Ventures Ltd",
-      "close": 19.11,
-      "change_pct": -5.82,
-      "volume": 1221559.0
+      "volume": 5244.0
     }
   ],
   "symbols": [
+    "ELLEN",
+    "DREAMFOLKS",
+    "TURTLEMINT",
+    "3IINFOLTD",
     "SINGERIND",
-    "AMBUJACEM",
-    "TERASOFT",
-    "20MICRONS",
     "PARSVNATH",
+    "TERASOFT",
     "OSIAHYPER",
-    "GULPOLY",
-    "APTUS",
-    "PRINCEPIPE",
-    "ORIENTCEM",
+    "GVKPIL",
     "IMPEXFERRO",
     "BHAGYANGR",
-    "TURTLEMINT",
-    "ARSSBL",
-    "INDIAGLYCO",
+    "DBEIL",
+    "REPL",
     "CEREBRAINT",
-    "JYOTISTRUC",
+    "ORIENTALTL",
     "PASHUPATI",
-    "RAJVIR",
-    "FISCHER"
+    "RAJVIR"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
