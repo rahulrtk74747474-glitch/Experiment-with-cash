@@ -3,8 +3,8 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 23 Dec 2026 11:22 PM IST  
-**Symbols:** 17  
+**Last fetch:** 23 Dec 2026 11:42 PM IST  
+**Symbols:** 16  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
@@ -25,4 +25,3 @@
 | 14 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.6 | -4.76 | 95868.0 |
 | 15 | ORIENTALTL | Oriental Trimex Limited | 3.72 | -4.86 | 223658.0 |
 | 16 | PASHUPATI | Pashupati Cotspin Ltd | 14.53 | -4.97 | 5673464.0 |
-| 17 | RAJVIR | Rajvir Industries Limited | 4.94 | -5.0 | 5244.0 |

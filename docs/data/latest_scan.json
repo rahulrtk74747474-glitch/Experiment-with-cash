@@ -1,8 +1,8 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-23T23:22:37.465805+05:30",
-  "count": 17,
+  "fetched_at": "2026-12-23T23:42:38.891457+05:30",
+  "count": 16,
   "rows": [
     {
       "symbol": "ELLEN",
@@ -115,13 +115,6 @@
       "close": 14.53,
       "change_pct": -4.97,
       "volume": 5673464.0
-    },
-    {
-      "symbol": "RAJVIR",
-      "name": "Rajvir Industries Limited",
-      "close": 4.94,
-      "change_pct": -5.0,
-      "volume": 5244.0
     }
   ],
   "symbols": [
@@ -140,8 +133,7 @@
     "REPL",
     "CEREBRAINT",
     "ORIENTALTL",
-    "PASHUPATI",
-    "RAJVIR"
+    "PASHUPATI"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true

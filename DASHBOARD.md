@@ -5,7 +5,7 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-23
-- **Last attempted price check:** 2026-12-23T23:22:37.465805+05:30
+- **Last attempted price check:** 2026-12-23T23:42:38.891457+05:30
 - **Prices independently verified:** 17/24
 - **Prices missing:** 7
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -56,8 +56,8 @@
 | CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
 | ORIENTALTL | Yes | No | ₹3.72 | Verified |
 | PASHUPATI | Yes | No | ₹14.53 | Verified |
-| RAJVIR | Yes | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | V2RETAIL | No | Yes | ₹124.60 | Verified |
+| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-23; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-23; got 0 |
