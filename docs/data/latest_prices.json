@@ -1,7 +1,7 @@
 {
   "status": "partial",
   "session_date": "2026-12-24",
-  "checked_at": "2026-12-24T22:57:30.020062+05:30",
+  "checked_at": "2026-12-24T23:11:31.025068+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 28,
@@ -258,7 +258,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-24; got 0"
+      "error": "No exact NSE equity token found in instrument master for DIL"
     },
     {
       "symbol": "MORARJEE",
