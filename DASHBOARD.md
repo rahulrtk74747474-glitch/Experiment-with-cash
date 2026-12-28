@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-28
-- **Last attempted price check:** 2026-12-29T02:25:55.257595+05:30
-- **Prices independently verified:** 23/27
-- **Prices missing:** 4
+- **Last attempted price check:** 2026-12-29T02:40:07.012003+05:30
+- **Prices independently verified:** 24/27
+- **Prices missing:** 3
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -23,7 +23,7 @@
 | MORARJEE | 734 | ₹6.81 | ₹4.07 | 2026-12-28 | ₹-2,011.16 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | ₹4.70 | 2026-12-28 | ₹-489.09 | Verified |
-| SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
+| SETUINFRA | 11363 | ₹0.44 | ₹0.33 | 2026-12-28 | ₹-1,249.93 | Verified |
 | V2RETAIL | 33 | ₹151.45 | ₹121.64 | 2026-12-28 | ₹-983.73 | Verified |
 
 ## Previous fully processed ledger (historical)
@@ -61,9 +61,9 @@
 | DISHTV | Yes | No | ₹1.62 | Verified |
 | PASHUPATI | Yes | No | ₹13.62 | Verified |
 | RAJVIR | No | Yes | ₹4.70 | Verified |
-| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-28; got 0 |
+| SETUINFRA | No | Yes | ₹0.33 | Verified |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-28; got 0 |
+| DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
 | MORARJEE | No | Yes | ₹4.07 | Verified |
 | GENSOL | No | Yes | ₹8.56 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
