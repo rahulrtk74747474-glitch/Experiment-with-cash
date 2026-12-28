@@ -2,40 +2,39 @@
 
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
-**NSE session:** 2026-12-25  
-**Checked at (IST):** 25 Dec 2026 11:26 PM  
-**Status:** error  
-**Verified:** 0/28  
+**NSE session:** 2026-12-28  
+**Checked at (IST):** 29 Dec 2026 02:25 AM  
+**Status:** partial  
+**Verified:** 23/27  
 
 Chartink supplies stock symbols only. Prices below are Angel One daily candle closes, not an assumption that an order executed at that exact price.
 
 | Symbol | Scanner? | Held? | Angel daily close ₹ | Candle date/time | Status | Error |
 | --- | :---: | :---: | ---: | --- | --- | --- |
-| TURTLEMINT | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| PPL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| COFFEEDAY | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| DBEIL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| UPL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| ARVINDFASN | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| SAKUMA | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| ESSARSHPNG | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| PASHUPATI | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| DREAMFOLKS | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| PARSVNATH | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| AVONMORE | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| ORIENTALTL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| OSIAHYPER | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| GVKPIL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| FINCABLES | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| REPL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| MEIL | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| IMPEXFERRO | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| BHAGYANGR | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| V2RETAIL | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| RAJVIR | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| SETUINFRA | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| FCONSUMER | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| DIL | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| MORARJEE | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| GENSOL | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
-| NAGAFERT | No | Yes | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| DBEIL | Yes | No | 4.9 | 2026-12-28T00:00:00+05:30 | verified | — |
+| FINCABLES | Yes | No | 994.9 | 2026-12-28T00:00:00+05:30 | verified | — |
+| SAKUMA | Yes | No | 1.54 | 2026-12-28T00:00:00+05:30 | verified | — |
+| VERANDA | Yes | No | 14.3 | 2026-12-28T00:00:00+05:30 | verified | — |
+| PPL | Yes | No | 188.67 | 2026-12-28T00:00:00+05:30 | verified | — |
+| PARSVNATH | Yes | No | 1.87 | 2026-12-28T00:00:00+05:30 | verified | — |
+| OSIAHYPER | Yes | No | 1.18 | 2026-12-28T00:00:00+05:30 | verified | — |
+| GVKPIL | Yes | No | 1.74 | 2026-12-28T00:00:00+05:30 | verified | — |
+| V2RETAIL | Yes | Yes | 121.64 | 2026-12-28T00:00:00+05:30 | verified | — |
+| NEWGEN | Yes | No | 361.05 | 2026-12-28T00:00:00+05:30 | verified | — |
+| DWARKESH | Yes | No | 42.82 | 2026-12-28T00:00:00+05:30 | verified | — |
+| TANLA | Yes | No | 527.85 | 2026-12-28T00:00:00+05:30 | verified | — |
+| IMPEXFERRO | Yes | No | 4.41 | 2026-12-28T00:00:00+05:30 | verified | — |
+| DREAMFOLKS | Yes | No | 53.07 | 2026-12-28T00:00:00+05:30 | verified | — |
+| PRINCEPIPE | Yes | No | 237.25 | 2026-12-28T00:00:00+05:30 | verified | — |
+| ESSARSHPNG | Yes | No | 14.12 | 2026-12-28T00:00:00+05:30 | verified | — |
+| MEIL | Yes | No | 205.51 | 2026-12-28T00:00:00+05:30 | verified | — |
+| TERASOFT | Yes | No | 225.6 | 2026-12-28T00:00:00+05:30 | verified | — |
+| DISHTV | Yes | No | 1.62 | 2026-12-28T00:00:00+05:30 | verified | — |
+| PASHUPATI | Yes | No | 13.62 | 2026-12-28T00:00:00+05:30 | verified | — |
+| RAJVIR | No | Yes | 4.7 | 2026-12-28T00:00:00+05:30 | verified | — |
+| SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-28; got 0 |
+| FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
+| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-28; got 0 |
+| MORARJEE | No | Yes | 4.07 | 2026-12-28T00:00:00+05:30 | verified | — |
+| GENSOL | No | Yes | 8.56 | 2026-12-28T00:00:00+05:30 | verified | — |
+| NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |

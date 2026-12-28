@@ -1,171 +1,171 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-25T23:26:10.480773+05:30",
+  "fetched_at": "2026-12-29T02:25:55.257595+05:30",
   "count": 20,
   "rows": [
     {
-      "symbol": "TURTLEMINT",
-      "name": "Turtlemint Fintech Solutions Ltd",
-      "close": 54.51,
-      "change_pct": -0.06,
-      "volume": 182660.0
-    },
-    {
-      "symbol": "PPL",
-      "name": "Prakash Pipes Ltd",
-      "close": 191.44,
-      "change_pct": -0.07,
-      "volume": 10858.0
-    },
-    {
-      "symbol": "COFFEEDAY",
-      "name": "Coffee Day Enterprises Limited",
-      "close": 25.89,
-      "change_pct": -0.19,
-      "volume": 301741.0
-    },
-    {
       "symbol": "DBEIL",
       "name": "Deepak Builders & Engineers India Ltd",
-      "close": 4.91,
+      "close": 4.9,
       "change_pct": -0.2,
-      "volume": 97669.0
-    },
-    {
-      "symbol": "UPL",
-      "name": "Upl Limited",
-      "close": 484.1,
-      "change_pct": -0.45,
-      "volume": 1713653.0
-    },
-    {
-      "symbol": "ARVINDFASN",
-      "name": "Arvind Fashions Ltd",
-      "close": 303.6,
-      "change_pct": -0.52,
-      "volume": 520160.0
-    },
-    {
-      "symbol": "SAKUMA",
-      "name": "Sakuma Exports Limited",
-      "close": 1.56,
-      "change_pct": -0.64,
-      "volume": 666345.0
-    },
-    {
-      "symbol": "ESSARSHPNG",
-      "name": "Essar Shipping Limited",
-      "close": 14.49,
-      "change_pct": -0.82,
-      "volume": 63891.0
-    },
-    {
-      "symbol": "PASHUPATI",
-      "name": "Pashupati Cotspin Ltd",
-      "close": 14.33,
-      "change_pct": -1.38,
-      "volume": 4130785.0
-    },
-    {
-      "symbol": "DREAMFOLKS",
-      "name": "Dreamfolks Services Ltd",
-      "close": 54.3,
-      "change_pct": -1.49,
-      "volume": 45862.0
-    },
-    {
-      "symbol": "PARSVNATH",
-      "name": "Parsvnath Developers Limited",
-      "close": 1.9,
-      "change_pct": -1.55,
-      "volume": 61827.0
-    },
-    {
-      "symbol": "AVONMORE",
-      "name": "Avonmore Capital & Management Services Ltd",
-      "close": 8.69,
-      "change_pct": -1.59,
-      "volume": 100639.0
-    },
-    {
-      "symbol": "ORIENTALTL",
-      "name": "Oriental Trimex Limited",
-      "close": 3.66,
-      "change_pct": -1.61,
-      "volume": 244635.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.2,
-      "change_pct": -1.64,
-      "volume": 35994.0
-    },
-    {
-      "symbol": "GVKPIL",
-      "name": "Gvk Power & Infrastructure Limited",
-      "close": 1.77,
-      "change_pct": -1.67,
-      "volume": 531805.0
+      "volume": 219094.0
     },
     {
       "symbol": "FINCABLES",
       "name": "Finolex Cables Limited",
-      "close": 1000.7,
-      "change_pct": -1.87,
-      "volume": 638026.0
+      "close": 994.9,
+      "change_pct": -0.58,
+      "volume": 301597.0
     },
     {
-      "symbol": "REPL",
-      "name": "Rudrabhishek Enterprises Ltd",
-      "close": 40.75,
-      "change_pct": -1.88,
-      "volume": 2494.0
+      "symbol": "SAKUMA",
+      "name": "Sakuma Exports Limited",
+      "close": 1.54,
+      "change_pct": -1.28,
+      "volume": 514698.0
     },
     {
-      "symbol": "MEIL",
-      "name": "Mangal Electrical Industries Ltd",
-      "close": 211.67,
-      "change_pct": -1.96,
-      "volume": 55073.0
+      "symbol": "VERANDA",
+      "name": "Veranda Learning Solutions Ltd",
+      "close": 14.3,
+      "change_pct": -1.31,
+      "volume": 35733.0
+    },
+    {
+      "symbol": "PPL",
+      "name": "Prakash Pipes Ltd",
+      "close": 188.67,
+      "change_pct": -1.45,
+      "volume": 12054.0
+    },
+    {
+      "symbol": "PARSVNATH",
+      "name": "Parsvnath Developers Limited",
+      "close": 1.87,
+      "change_pct": -1.58,
+      "volume": 50726.0
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.18,
+      "change_pct": -1.67,
+      "volume": 45889.0
+    },
+    {
+      "symbol": "GVKPIL",
+      "name": "Gvk Power & Infrastructure Limited",
+      "close": 1.74,
+      "change_pct": -1.69,
+      "volume": 493250.0
+    },
+    {
+      "symbol": "V2RETAIL",
+      "name": "V2 Retail Limited",
+      "close": 121.64,
+      "change_pct": -1.71,
+      "volume": 3941650.0
+    },
+    {
+      "symbol": "NEWGEN",
+      "name": "Newgen Software Technologies Ltd",
+      "close": 361.05,
+      "change_pct": -1.72,
+      "volume": 343098.0
+    },
+    {
+      "symbol": "DWARKESH",
+      "name": "Dwarikesh Sugar Industries Limited",
+      "close": 42.82,
+      "change_pct": -1.72,
+      "volume": 508126.0
+    },
+    {
+      "symbol": "TANLA",
+      "name": "Tanla Solutions Limited",
+      "close": 527.85,
+      "change_pct": -1.74,
+      "volume": 216659.0
     },
     {
       "symbol": "IMPEXFERRO",
       "name": "Impex Ferro Tech Limited",
-      "close": 4.5,
-      "change_pct": -1.96,
-      "volume": 30.0
+      "close": 4.41,
+      "change_pct": -2.0,
+      "volume": 43.0
     },
     {
-      "symbol": "BHAGYANGR",
-      "name": "Bhagyanagar India",
-      "close": 53.33,
-      "change_pct": -1.98,
-      "volume": 7691.0
+      "symbol": "DREAMFOLKS",
+      "name": "Dreamfolks Services Ltd",
+      "close": 53.07,
+      "change_pct": -2.27,
+      "volume": 85260.0
+    },
+    {
+      "symbol": "PRINCEPIPE",
+      "name": "Prince Pipes & Fittings Ltd",
+      "close": 237.25,
+      "change_pct": -2.31,
+      "volume": 148204.0
+    },
+    {
+      "symbol": "ESSARSHPNG",
+      "name": "Essar Shipping Limited",
+      "close": 14.12,
+      "change_pct": -2.55,
+      "volume": 124931.0
+    },
+    {
+      "symbol": "MEIL",
+      "name": "Mangal Electrical Industries Ltd",
+      "close": 205.51,
+      "change_pct": -2.91,
+      "volume": 57258.0
+    },
+    {
+      "symbol": "TERASOFT",
+      "name": "Tera Software Ltd",
+      "close": 225.6,
+      "change_pct": -3.59,
+      "volume": 3931.0
+    },
+    {
+      "symbol": "DISHTV",
+      "name": "Dish Tv India Limited",
+      "close": 1.62,
+      "change_pct": -4.14,
+      "volume": 2055301.0
+    },
+    {
+      "symbol": "PASHUPATI",
+      "name": "Pashupati Cotspin Ltd",
+      "close": 13.62,
+      "change_pct": -4.95,
+      "volume": 1909322.0
     }
   ],
   "symbols": [
-    "TURTLEMINT",
-    "PPL",
-    "COFFEEDAY",
     "DBEIL",
-    "UPL",
-    "ARVINDFASN",
+    "FINCABLES",
     "SAKUMA",
-    "ESSARSHPNG",
-    "PASHUPATI",
-    "DREAMFOLKS",
+    "VERANDA",
+    "PPL",
     "PARSVNATH",
-    "AVONMORE",
-    "ORIENTALTL",
     "OSIAHYPER",
     "GVKPIL",
-    "FINCABLES",
-    "REPL",
-    "MEIL",
+    "V2RETAIL",
+    "NEWGEN",
+    "DWARKESH",
+    "TANLA",
     "IMPEXFERRO",
-    "BHAGYANGR"
+    "DREAMFOLKS",
+    "PRINCEPIPE",
+    "ESSARSHPNG",
+    "MEIL",
+    "TERASOFT",
+    "DISHTV",
+    "PASHUPATI"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true

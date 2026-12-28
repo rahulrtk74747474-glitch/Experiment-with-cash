@@ -1,234 +1,224 @@
 {
-  "status": "error",
-  "session_date": "2026-12-25",
-  "checked_at": "2026-12-25T23:26:10.480773+05:30",
+  "status": "partial",
+  "session_date": "2026-12-28",
+  "checked_at": "2026-12-29T02:25:55.257595+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 28,
-    "verified": 0,
-    "missing": 28
+    "total": 27,
+    "verified": 23,
+    "missing": 4
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
     {
-      "symbol": "TURTLEMINT",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "PPL",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "COFFEEDAY",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
       "symbol": "DBEIL",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "UPL",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "ARVINDFASN",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "SAKUMA",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "ESSARSHPNG",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "PASHUPATI",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "DREAMFOLKS",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "PARSVNATH",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "AVONMORE",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "ORIENTALTL",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
-    },
-    {
-      "symbol": "GVKPIL",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 4.9,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "FINCABLES",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 994.9,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
-      "symbol": "REPL",
+      "symbol": "SAKUMA",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 1.54,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
-      "symbol": "MEIL",
+      "symbol": "VERANDA",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 14.3,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "PPL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 188.67,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "PARSVNATH",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1.87,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1.18,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "GVKPIL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1.74,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "V2RETAIL",
+      "scanner_match": true,
+      "held_position": true,
+      "status": "verified",
+      "daily_close": 121.64,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "NEWGEN",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 361.05,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "DWARKESH",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 42.82,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "TANLA",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 527.85,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "IMPEXFERRO",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 4.41,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
-      "symbol": "BHAGYANGR",
+      "symbol": "DREAMFOLKS",
       "scanner_match": true,
       "held_position": false,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 53.07,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
-      "symbol": "V2RETAIL",
-      "scanner_match": false,
-      "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "symbol": "PRINCEPIPE",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 237.25,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "ESSARSHPNG",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 14.12,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "MEIL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 205.51,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "TERASOFT",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 225.6,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "DISHTV",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 1.62,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "PASHUPATI",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 13.62,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "RAJVIR",
       "scanner_match": false,
       "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 4.7,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "SETUINFRA",
@@ -238,7 +228,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-28; got 0"
     },
     {
       "symbol": "FCONSUMER",
@@ -248,7 +238,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "error": "No exact NSE equity token found in instrument master for FCONSUMER"
     },
     {
       "symbol": "DIL",
@@ -258,27 +248,27 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-28; got 0"
     },
     {
       "symbol": "MORARJEE",
       "scanner_match": false,
       "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 4.07,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "GENSOL",
       "scanner_match": false,
       "held_position": true,
-      "status": "missing",
-      "daily_close": null,
-      "source": null,
-      "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "status": "verified",
+      "daily_close": 8.56,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-28T00:00:00+05:30",
+      "error": null
     },
     {
       "symbol": "NAGAFERT",
@@ -288,7 +278,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+      "error": "No exact NSE equity token found in instrument master for NAGAFERT"
     }
   ]
 }
