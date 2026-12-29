@@ -5,7 +5,7 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2026-12-29
-- **Last attempted price check:** 2026-12-29T23:39:40.743875+05:30
+- **Last attempted price check:** 2026-12-29T23:48:16.922425+05:30
 - **Prices independently verified:** 23/28
 - **Prices missing:** 5
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -40,6 +40,7 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
+| BOSCHLTD | Yes | No | ₹2,800.00 | Verified |
 | PPL | Yes | No | ₹188.78 | Verified |
 | ESSARSHPNG | Yes | No | ₹14.05 | Verified |
 | TERASOFT | Yes | No | ₹224.95 | Verified |
@@ -59,12 +60,11 @@
 | NEWGEN | Yes | No | ₹354.90 | Verified |
 | GVKPIL | Yes | No | ₹1.71 | Verified |
 | IMPEXFERRO | Yes | No | ₹4.33 | Verified |
-| DBEIL | Yes | No | ₹4.79 | Verified |
 | V2RETAIL | No | Yes | ₹115.81 | Verified |
 | RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-29; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
+| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-29; got 0 |
 | MORARJEE | No | Yes | ₹4.27 | Verified |
 | GENSOL | No | Yes | ₹8.96 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |

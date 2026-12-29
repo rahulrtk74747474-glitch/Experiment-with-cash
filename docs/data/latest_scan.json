@@ -1,9 +1,16 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-29T23:39:40.743875+05:30",
+  "fetched_at": "2026-12-29T23:48:16.922425+05:30",
   "count": 20,
   "rows": [
+    {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "close": 2800.0,
+      "change_pct": 1.27,
+      "volume": 2660812.0
+    },
     {
       "symbol": "PPL",
       "name": "Prakash Pipes Ltd",
@@ -136,16 +143,10 @@
       "close": 4.33,
       "change_pct": -1.81,
       "volume": 25.0
-    },
-    {
-      "symbol": "DBEIL",
-      "name": "Deepak Builders & Engineers India Ltd",
-      "close": 4.81,
-      "change_pct": -1.84,
-      "volume": 160017.0
     }
   ],
   "symbols": [
+    "BOSCHLTD",
     "PPL",
     "ESSARSHPNG",
     "TERASOFT",
@@ -164,8 +165,7 @@
     "OSIAHYPER",
     "NEWGEN",
     "GVKPIL",
-    "IMPEXFERRO",
-    "DBEIL"
+    "IMPEXFERRO"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
