@@ -1,7 +1,7 @@
 {
   "status": "partial",
   "session_date": "2026-12-29",
-  "checked_at": "2026-12-29T23:48:16.922425+05:30",
+  "checked_at": "2026-12-30T00:16:27.855619+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 28,
@@ -10,16 +10,6 @@
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
-    {
-      "symbol": "BOSCHLTD",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 2800.0,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-29T00:00:00+05:30",
-      "error": null
-    },
     {
       "symbol": "PPL",
       "scanner_match": true,
@@ -35,7 +25,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 14.05,
+      "daily_close": 14.09,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -65,7 +55,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 121.15,
+      "daily_close": 121.26,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -105,7 +95,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 140.54,
+      "daily_close": 140.48,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -115,7 +105,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 52.16,
+      "daily_close": 52.63,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -145,7 +135,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 695.0,
+      "daily_close": 695.75,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -206,6 +196,16 @@
       "held_position": false,
       "status": "verified",
       "daily_close": 4.33,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-29T00:00:00+05:30",
+      "error": null
+    },
+    {
+      "symbol": "DBEIL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 4.81,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
@@ -275,7 +275,7 @@
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 8.96,
+      "daily_close": 8.9,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-29T00:00:00+05:30",
       "error": null
