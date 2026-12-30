@@ -1,7 +1,7 @@
 {
   "status": "partial",
   "session_date": "2026-12-30",
-  "checked_at": "2026-12-30T23:55:22.405431+05:30",
+  "checked_at": "2026-12-31T00:12:12.983411+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
     "total": 28,
@@ -10,16 +10,6 @@
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
-    {
-      "symbol": "BOSCHLTD",
-      "scanner_match": true,
-      "held_position": false,
-      "status": "verified",
-      "daily_close": 2805.0,
-      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
-      "candle_timestamp": "2026-12-30T00:00:00+05:30",
-      "error": null
-    },
     {
       "symbol": "UTTAMSUGAR",
       "scanner_match": true,
@@ -45,7 +35,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 8.79,
+      "daily_close": 8.72,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-30T00:00:00+05:30",
       "error": null
@@ -115,7 +105,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 681.1,
+      "daily_close": 681.85,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-30T00:00:00+05:30",
       "error": null
@@ -145,7 +135,7 @@
       "scanner_match": true,
       "held_position": false,
       "status": "verified",
-      "daily_close": 5.0,
+      "daily_close": 4.98,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-30T00:00:00+05:30",
       "error": null
@@ -211,6 +201,16 @@
       "error": null
     },
     {
+      "symbol": "DAMCAPITAL",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "verified",
+      "daily_close": 124.19,
+      "source": "Angel One SmartAPI NSE ONE_DAY daily close",
+      "candle_timestamp": "2026-12-30T00:00:00+05:30",
+      "error": null
+    },
+    {
       "symbol": "V2RETAIL",
       "scanner_match": false,
       "held_position": true,
@@ -258,7 +258,7 @@
       "daily_close": null,
       "source": null,
       "candle_timestamp": null,
-      "error": "Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-30; got 0"
+      "error": "No exact NSE equity token found in instrument master for DIL"
     },
     {
       "symbol": "MORARJEE",
@@ -275,7 +275,7 @@
       "scanner_match": false,
       "held_position": true,
       "status": "verified",
-      "daily_close": 8.9,
+      "daily_close": 8.65,
       "source": "Angel One SmartAPI NSE ONE_DAY daily close",
       "candle_timestamp": "2026-12-30T00:00:00+05:30",
       "error": null

@@ -1,16 +1,9 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-30T23:55:22.405431+05:30",
+  "fetched_at": "2026-12-31T00:12:12.983411+05:30",
   "count": 20,
   "rows": [
-    {
-      "symbol": "BOSCHLTD",
-      "name": "Bosch Limited",
-      "close": 2805.0,
-      "change_pct": 0.18,
-      "volume": 2796437.0
-    },
     {
       "symbol": "UTTAMSUGAR",
       "name": "Uttam Sugar Mills Limited",
@@ -143,10 +136,16 @@
       "close": 132.84,
       "change_pct": -3.18,
       "volume": 51681.0
+    },
+    {
+      "symbol": "DAMCAPITAL",
+      "name": "Dam Capital Advisors Ltd",
+      "close": 124.19,
+      "change_pct": -3.21,
+      "volume": 220094.0
     }
   ],
   "symbols": [
-    "BOSCHLTD",
     "UTTAMSUGAR",
     "NAVKARCORP",
     "JYOTISTRUC",
@@ -165,7 +164,8 @@
     "TANLA",
     "NARMADA",
     "COFFEEDAY",
-    "GULPOLY"
+    "GULPOLY",
+    "DAMCAPITAL"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
