@@ -3,7 +3,7 @@
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
 **NSE session:** 2026-12-30  
-**Checked at (IST):** 30 Dec 2026 11:19 PM  
+**Checked at (IST):** 30 Dec 2026 11:33 PM  
 **Status:** partial  
 **Verified:** 23/28  
 
@@ -11,7 +11,6 @@ Chartink supplies stock symbols only. Prices below are Angel One daily candle cl
 
 | Symbol | Scanner? | Held? | Angel daily close ₹ | Candle date/time | Status | Error |
 | --- | :---: | :---: | ---: | --- | --- | --- |
-| BOSCHLTD | Yes | No | 2805.0 | 2026-12-30T00:00:00+05:30 | verified | — |
 | UTTAMSUGAR | Yes | No | 334.85 | 2026-12-30T00:00:00+05:30 | verified | — |
 | NAVKARCORP | Yes | No | 76.32 | 2026-12-30T00:00:00+05:30 | verified | — |
 | JYOTISTRUC | Yes | No | 8.79 | 2026-12-30T00:00:00+05:30 | verified | — |
@@ -31,11 +30,12 @@ Chartink supplies stock symbols only. Prices below are Angel One daily candle cl
 | NARMADA | Yes | No | 6.35 | 2026-12-30T00:00:00+05:30 | verified | — |
 | COFFEEDAY | Yes | No | 24.46 | 2026-12-30T00:00:00+05:30 | verified | — |
 | GULPOLY | Yes | No | 132.84 | 2026-12-30T00:00:00+05:30 | verified | — |
+| DAMCAPITAL | Yes | No | 124.19 | 2026-12-30T00:00:00+05:30 | verified | — |
 | V2RETAIL | No | Yes | 108.73 | 2026-12-30T00:00:00+05:30 | verified | — |
 | RAJVIR | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for RAJVIR |
 | SETUINFRA | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-30; got 0 |
 | FCONSUMER | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | — | missing | Expected exactly one valid NSE ONE_DAY bar for DIL on 2026-12-30; got 0 |
+| DIL | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for DIL |
 | MORARJEE | No | Yes | 4.06 | 2026-12-30T00:00:00+05:30 | verified | — |
 | GENSOL | No | Yes | 8.9 | 2026-12-30T00:00:00+05:30 | verified | — |
 | NAGAFERT | No | Yes | — | — | missing | No exact NSE equity token found in instrument master for NAGAFERT |
