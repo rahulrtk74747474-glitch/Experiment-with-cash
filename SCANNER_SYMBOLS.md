@@ -3,29 +3,29 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 30 Dec 2026 12:37 AM IST  
+**Last fetch:** 30 Dec 2026 11:19 PM IST  
 **Symbols:** 20  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | PPL | Prakash Pipes Ltd | 188.78 | 0.06 | 16968.0 |
-| 2 | ESSARSHPNG | Essar Shipping Limited | 14.09 | -0.21 | 34326.0 |
-| 3 | TERASOFT | Tera Software Ltd | 224.95 | -0.29 | 4926.0 |
-| 4 | DWARKESH | Dwarikesh Sugar Industries Limited | 42.66 | -0.37 | 473630.0 |
-| 5 | SHK | S H Kelkar And Company Limited | 121.26 | -0.38 | 190856.0 |
-| 6 | SAKUMA | Sakuma Exports Limited | 1.53 | -0.65 | 581898.0 |
-| 7 | FINPIPE | Finolex Industries Limited | 128.42 | -0.76 | 360818.0 |
-| 8 | COFFEEDAY | Coffee Day Enterprises Limited | 25.24 | -0.79 | 419992.0 |
-| 9 | GIPCL | Gujarat Industries Power Company Limited | 140.48 | -0.82 | 74025.0 |
-| 10 | DREAMFOLKS | Dreamfolks Services Ltd | 52.63 | -0.83 | 32128.0 |
-| 11 | NARMADA | Narmada Agrobase Ltd | 6.55 | -0.91 | 3211784.0 |
-| 12 | VIKASECO | Vikas Ecotech Limited | 0.75 | -1.32 | 1579343.0 |
-| 13 | RAMCOCEM | The Ramco Cements Limited | 695.75 | -1.42 | 95816.0 |
-| 14 | TANLA | Tanla Solutions Limited | 519.5 | -1.58 | 235943.0 |
-| 15 | PARSVNATH | Parsvnath Developers Limited | 1.84 | -1.6 | 72859.0 |
-| 16 | OSIAHYPER | Osia Hyper Retail Ltd | 1.16 | -1.69 | 20572.0 |
-| 17 | NEWGEN | Newgen Software Technologies Ltd | 354.9 | -1.7 | 351128.0 |
-| 18 | GVKPIL | Gvk Power & Infrastructure Limited | 1.71 | -1.72 | 415435.0 |
-| 19 | IMPEXFERRO | Impex Ferro Tech Limited | 4.33 | -1.81 | 25.0 |
-| 20 | DBEIL | Deepak Builders & Engineers India Ltd | 4.81 | -1.84 | 160017.0 |
+| 1 | BOSCHLTD | Bosch Limited | 2805.0 | 0.18 | 2796437.0 |
+| 2 | UTTAMSUGAR | Uttam Sugar Mills Limited | 334.85 | -0.86 | 116829.0 |
+| 3 | NAVKARCORP | Navkar Corporation Limited | 76.32 | -1.09 | 223292.0 |
+| 4 | JYOTISTRUC | Jyoti Structures Limited | 8.72 | -1.25 | 10156894.0 |
+| 5 | SHK | S H Kelkar And Company Limited | 119.45 | -1.49 | 203670.0 |
+| 6 | PARSVNATH | Parsvnath Developers Limited | 1.81 | -1.63 | 17427.0 |
+| 7 | OSIAHYPER | Osia Hyper Retail Ltd | 1.14 | -1.72 | 30860.0 |
+| 8 | GVKPIL | Gvk Power & Infrastructure Limited | 1.68 | -1.75 | 250381.0 |
+| 9 | IMPEXFERRO | Impex Ferro Tech Limited | 4.25 | -1.85 | 5.0 |
+| 10 | SAKUMA | Sakuma Exports Limited | 1.5 | -1.96 | 846966.0 |
+| 11 | RAMCOCEM | The Ramco Cements Limited | 681.85 | -2.0 | 161037.0 |
+| 12 | RELINFRA | Reliance Infrastructure Limited | 50.48 | -2.0 | 71840.0 |
+| 13 | RUPA | Rupa & Company Limited | 104.93 | -2.14 | 150578.0 |
+| 14 | AKSHOPTFBR | Aksh Optifibre Limited | 4.98 | -2.35 | 169295.0 |
+| 15 | DWARKESH | Dwarikesh Sugar Industries Limited | 41.63 | -2.41 | 881461.0 |
+| 16 | RAJMET | Rajnandini Metal Ltd | 2.35 | -2.49 | 347056.0 |
+| 17 | TANLA | Tanla Solutions Limited | 504.0 | -2.98 | 361525.0 |
+| 18 | NARMADA | Narmada Agrobase Ltd | 6.35 | -3.05 | 498727.0 |
+| 19 | COFFEEDAY | Coffee Day Enterprises Limited | 24.46 | -3.09 | 499579.0 |
+| 20 | GULPOLY | Gulshan Polyols Limited | 132.84 | -3.18 | 51681.0 |
