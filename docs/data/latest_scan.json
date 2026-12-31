@@ -1,9 +1,16 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-31T23:28:33.364635+05:30",
+  "fetched_at": "2026-12-31T23:43:22.155177+05:30",
   "count": 20,
   "rows": [
+    {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "close": 2855.0,
+      "change_pct": 1.78,
+      "volume": 1035475.0
+    },
     {
       "symbol": "ESSARSHPNG",
       "name": "Essar Shipping Limited",
@@ -136,16 +143,10 @@
       "close": 545.05,
       "change_pct": -3.49,
       "volume": 508476.0
-    },
-    {
-      "symbol": "CHEMFAB",
-      "name": "Chemfab Alkalis Ltd",
-      "close": 261.4,
-      "change_pct": -3.51,
-      "volume": 5701.0
     }
   ],
   "symbols": [
+    "BOSCHLTD",
     "ESSARSHPNG",
     "RAMCOCEM",
     "NAVKARCORP",
@@ -164,8 +165,7 @@
     "NARMADA",
     "FOODLINK",
     "AIRAN",
-    "WAAREERTL",
-    "CHEMFAB"
+    "WAAREERTL"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
