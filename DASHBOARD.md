@@ -4,8 +4,8 @@
 
 ## Price-update status
 
-- **Angel One observed NSE session:** 2026-12-30
-- **Last attempted price check:** 2026-12-31T00:12:12.983411+05:30
+- **Angel One observed NSE session:** 2026-12-31
+- **Last attempted price check:** 2026-12-31T23:28:33.364635+05:30
 - **Prices independently verified:** 23/28
 - **Prices missing:** 5
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
@@ -19,12 +19,12 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | ₹8.65 | 2026-12-30 | ₹-531.48 | Verified |
-| MORARJEE | 734 | ₹6.81 | ₹4.06 | 2026-12-30 | ₹-2,018.50 | Verified |
+| GENSOL | 516 | ₹9.68 | ₹8.57 | 2026-12-31 | ₹-572.76 | Verified |
+| MORARJEE | 734 | ₹6.81 | ₹3.91 | 2026-12-31 | ₹-2,128.60 | Verified |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹108.73 | 2026-12-30 | ₹-1,409.76 | Verified |
+| V2RETAIL | 33 | ₹151.45 | ₹112.00 | 2026-12-31 | ₹-1,301.85 | Verified |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,33 +40,33 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| UTTAMSUGAR | Yes | No | ₹334.85 | Verified |
-| NAVKARCORP | Yes | No | ₹76.32 | Verified |
-| JYOTISTRUC | Yes | No | ₹8.72 | Verified |
-| SHK | Yes | No | ₹119.45 | Verified |
-| PARSVNATH | Yes | No | ₹1.81 | Verified |
-| OSIAHYPER | Yes | No | ₹1.14 | Verified |
-| GVKPIL | Yes | No | ₹1.68 | Verified |
-| IMPEXFERRO | Yes | No | ₹4.25 | Verified |
-| SAKUMA | Yes | No | ₹1.50 | Verified |
+| ESSARSHPNG | Yes | No | ₹13.79 | Verified |
 | RAMCOCEM | Yes | No | ₹681.85 | Verified |
-| RELINFRA | Yes | No | ₹50.48 | Verified |
-| RUPA | Yes | No | ₹104.93 | Verified |
-| AKSHOPTFBR | Yes | No | ₹4.98 | Verified |
-| DWARKESH | Yes | No | ₹41.63 | Verified |
-| RAJMET | Yes | No | ₹2.35 | Verified |
-| TANLA | Yes | No | ₹504.00 | Verified |
-| NARMADA | Yes | No | ₹6.35 | Verified |
-| COFFEEDAY | Yes | No | ₹24.46 | Verified |
-| GULPOLY | Yes | No | ₹132.84 | Verified |
-| DAMCAPITAL | Yes | No | ₹124.19 | Verified |
-| V2RETAIL | No | Yes | ₹108.73 | Verified |
+| NAVKARCORP | Yes | No | ₹76.32 | Verified |
+| FEL | Yes | No | ₹0.28 | Verified |
+| GULPOLY | Yes | No | ₹132.51 | Verified |
+| ELLEN | Yes | No | ₹225.00 | Verified |
+| SALASAR | Yes | No | ₹3.95 | Verified |
+| KPIGREEN | Yes | No | ₹255.15 | Verified |
+| HIRECT | Yes | No | ₹550.15 | Verified |
+| PARSVNATH | Yes | No | ₹1.78 | Verified |
+| OSIAHYPER | Yes | No | ₹1.12 | Verified |
+| GVKPIL | Yes | No | ₹1.65 | Verified |
+| IMPEXFERRO | Yes | No | ₹4.17 | Verified |
+| RELINFRA | Yes | No | ₹49.48 | Verified |
+| GENCON | Yes | No | ₹12.80 | Verified |
+| NARMADA | Yes | No | ₹6.17 | Verified |
+| FOODLINK | Yes | No | ₹140.53 | Verified |
+| AIRAN | Yes | No | ₹11.46 | Verified |
+| WAAREERTL | Yes | No | ₹545.05 | Verified |
+| CHEMFAB | Yes | No | ₹261.40 | Verified |
+| V2RETAIL | No | Yes | ₹112.00 | Verified |
 | RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
-| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-30; got 0 |
+| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2026-12-31; got 0 |
 | FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
 | DIL | No | Yes | — | No exact NSE equity token found in instrument master for DIL |
-| MORARJEE | No | Yes | ₹4.06 | Verified |
-| GENSOL | No | Yes | ₹8.65 | Verified |
+| MORARJEE | No | Yes | ₹3.91 | Verified |
+| GENSOL | No | Yes | ₹8.57 | Verified |
 | NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
 
 ---

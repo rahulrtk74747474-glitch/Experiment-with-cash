@@ -1,171 +1,171 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2026-12-31T00:12:12.983411+05:30",
+  "fetched_at": "2026-12-31T23:28:33.364635+05:30",
   "count": 20,
   "rows": [
     {
-      "symbol": "UTTAMSUGAR",
-      "name": "Uttam Sugar Mills Limited",
-      "close": 334.85,
-      "change_pct": -0.86,
-      "volume": 116829.0
-    },
-    {
-      "symbol": "NAVKARCORP",
-      "name": "Navkar Corporation Limited",
-      "close": 76.32,
-      "change_pct": -1.09,
-      "volume": 223292.0
-    },
-    {
-      "symbol": "JYOTISTRUC",
-      "name": "Jyoti Structures Limited",
-      "close": 8.72,
-      "change_pct": -1.25,
-      "volume": 10156894.0
-    },
-    {
-      "symbol": "SHK",
-      "name": "S H Kelkar And Company Limited",
-      "close": 119.45,
-      "change_pct": -1.49,
-      "volume": 203670.0
-    },
-    {
-      "symbol": "PARSVNATH",
-      "name": "Parsvnath Developers Limited",
-      "close": 1.81,
-      "change_pct": -1.63,
-      "volume": 17427.0
-    },
-    {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.14,
-      "change_pct": -1.72,
-      "volume": 30860.0
-    },
-    {
-      "symbol": "GVKPIL",
-      "name": "Gvk Power & Infrastructure Limited",
-      "close": 1.68,
-      "change_pct": -1.75,
-      "volume": 250381.0
-    },
-    {
-      "symbol": "IMPEXFERRO",
-      "name": "Impex Ferro Tech Limited",
-      "close": 4.25,
-      "change_pct": -1.85,
-      "volume": 5.0
-    },
-    {
-      "symbol": "SAKUMA",
-      "name": "Sakuma Exports Limited",
-      "close": 1.5,
-      "change_pct": -1.96,
-      "volume": 846966.0
+      "symbol": "ESSARSHPNG",
+      "name": "Essar Shipping Limited",
+      "close": 13.62,
+      "change_pct": 0.15,
+      "volume": 123564.0
     },
     {
       "symbol": "RAMCOCEM",
       "name": "The Ramco Cements Limited",
       "close": 681.85,
-      "change_pct": -2.0,
-      "volume": 161037.0
+      "change_pct": 0.0,
+      "volume": 570545.0
     },
     {
-      "symbol": "RELINFRA",
-      "name": "Reliance Infrastructure Limited",
-      "close": 50.48,
-      "change_pct": -2.0,
-      "volume": 71840.0
+      "symbol": "NAVKARCORP",
+      "name": "Navkar Corporation Limited",
+      "close": 76.32,
+      "change_pct": 0.0,
+      "volume": 216296.0
     },
     {
-      "symbol": "RUPA",
-      "name": "Rupa & Company Limited",
-      "close": 104.93,
-      "change_pct": -2.14,
-      "volume": 150578.0
-    },
-    {
-      "symbol": "AKSHOPTFBR",
-      "name": "Aksh Optifibre Limited",
-      "close": 4.98,
-      "change_pct": -2.35,
-      "volume": 169295.0
-    },
-    {
-      "symbol": "DWARKESH",
-      "name": "Dwarikesh Sugar Industries Limited",
-      "close": 41.63,
-      "change_pct": -2.41,
-      "volume": 881461.0
-    },
-    {
-      "symbol": "RAJMET",
-      "name": "Rajnandini Metal Ltd",
-      "close": 2.35,
-      "change_pct": -2.49,
-      "volume": 347056.0
-    },
-    {
-      "symbol": "TANLA",
-      "name": "Tanla Solutions Limited",
-      "close": 504.0,
-      "change_pct": -2.98,
-      "volume": 361525.0
-    },
-    {
-      "symbol": "NARMADA",
-      "name": "Narmada Agrobase Ltd",
-      "close": 6.35,
-      "change_pct": -3.05,
-      "volume": 498727.0
-    },
-    {
-      "symbol": "COFFEEDAY",
-      "name": "Coffee Day Enterprises Limited",
-      "close": 24.46,
-      "change_pct": -3.09,
-      "volume": 499579.0
+      "symbol": "FEL",
+      "name": "Future Enterprises Limited",
+      "close": 0.27,
+      "change_pct": 0.0,
+      "volume": 161748.0
     },
     {
       "symbol": "GULPOLY",
       "name": "Gulshan Polyols Limited",
-      "close": 132.84,
-      "change_pct": -3.18,
-      "volume": 51681.0
+      "close": 132.36,
+      "change_pct": -0.36,
+      "volume": 54939.0
     },
     {
-      "symbol": "DAMCAPITAL",
-      "name": "Dam Capital Advisors Ltd",
-      "close": 124.19,
-      "change_pct": -3.21,
-      "volume": 220094.0
+      "symbol": "ELLEN",
+      "name": "ELLEN",
+      "close": 224.55,
+      "change_pct": -0.88,
+      "volume": 238497.0
+    },
+    {
+      "symbol": "SALASAR",
+      "name": "Salasar Techno Engineering Ltd",
+      "close": 3.97,
+      "change_pct": -1.24,
+      "volume": 2454516.0
+    },
+    {
+      "symbol": "KPIGREEN",
+      "name": "KPI Green Energy Ltd",
+      "close": 255.15,
+      "change_pct": -1.3,
+      "volume": 842626.0
+    },
+    {
+      "symbol": "HIRECT",
+      "name": "Hind Rectifiers Limited",
+      "close": 550.15,
+      "change_pct": -1.4,
+      "volume": 153380.0
+    },
+    {
+      "symbol": "PARSVNATH",
+      "name": "Parsvnath Developers Limited",
+      "close": 1.78,
+      "change_pct": -1.66,
+      "volume": 40020.0
+    },
+    {
+      "symbol": "OSIAHYPER",
+      "name": "Osia Hyper Retail Ltd",
+      "close": 1.12,
+      "change_pct": -1.75,
+      "volume": 28121.0
+    },
+    {
+      "symbol": "GVKPIL",
+      "name": "Gvk Power & Infrastructure Limited",
+      "close": 1.65,
+      "change_pct": -1.79,
+      "volume": 473056.0
+    },
+    {
+      "symbol": "IMPEXFERRO",
+      "name": "Impex Ferro Tech Limited",
+      "close": 4.17,
+      "change_pct": -1.88,
+      "volume": 152347.0
+    },
+    {
+      "symbol": "RELINFRA",
+      "name": "Reliance Infrastructure Limited",
+      "close": 49.48,
+      "change_pct": -1.98,
+      "volume": 127043.0
+    },
+    {
+      "symbol": "GENCON",
+      "name": "Generic Engineering Construction & Projects Ltd",
+      "close": 12.39,
+      "change_pct": -2.21,
+      "volume": 233388.0
+    },
+    {
+      "symbol": "NARMADA",
+      "name": "Narmada Agrobase Ltd",
+      "close": 6.17,
+      "change_pct": -2.83,
+      "volume": 292453.0
+    },
+    {
+      "symbol": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Ltd",
+      "close": 140.53,
+      "change_pct": -3.1,
+      "volume": 316340.0
+    },
+    {
+      "symbol": "AIRAN",
+      "name": "Airan Ltd",
+      "close": 11.4,
+      "change_pct": -3.47,
+      "volume": 113829.0
+    },
+    {
+      "symbol": "WAAREERTL",
+      "name": "Waaree Renewables Technologies Ltd",
+      "close": 545.05,
+      "change_pct": -3.49,
+      "volume": 508476.0
+    },
+    {
+      "symbol": "CHEMFAB",
+      "name": "Chemfab Alkalis Ltd",
+      "close": 261.4,
+      "change_pct": -3.51,
+      "volume": 5701.0
     }
   ],
   "symbols": [
-    "UTTAMSUGAR",
+    "ESSARSHPNG",
+    "RAMCOCEM",
     "NAVKARCORP",
-    "JYOTISTRUC",
-    "SHK",
+    "FEL",
+    "GULPOLY",
+    "ELLEN",
+    "SALASAR",
+    "KPIGREEN",
+    "HIRECT",
     "PARSVNATH",
     "OSIAHYPER",
     "GVKPIL",
     "IMPEXFERRO",
-    "SAKUMA",
-    "RAMCOCEM",
     "RELINFRA",
-    "RUPA",
-    "AKSHOPTFBR",
-    "DWARKESH",
-    "RAJMET",
-    "TANLA",
+    "GENCON",
     "NARMADA",
-    "COFFEEDAY",
-    "GULPOLY",
-    "DAMCAPITAL"
+    "FOODLINK",
+    "AIRAN",
+    "WAAREERTL",
+    "CHEMFAB"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true
