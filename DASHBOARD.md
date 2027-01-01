@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2027-01-01
-- **Last attempted price check:** 2027-01-01T23:50:53.030434+05:30
-- **Prices independently verified:** 17/23
-- **Prices missing:** 6
+- **Last attempted price check:** 2027-01-02T00:02:27.510674+05:30
+- **Prices independently verified:** 0/23
+- **Prices missing:** 23
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -19,12 +19,12 @@
 | --- | ---: | ---: | ---: | --- | ---: | --- |
 | DIL | 7692 | ₹0.65 | — | — | — | **Price unavailable — previous quote stale** |
 | FCONSUMER | 22727 | ₹0.22 | — | — | — | **Price unavailable — previous quote stale** |
-| GENSOL | 516 | ₹9.68 | ₹8.64 | 2027-01-01 | ₹-536.64 | Verified |
-| MORARJEE | 734 | ₹6.81 | ₹4.10 | 2027-01-01 | ₹-1,989.14 | Verified |
+| GENSOL | 516 | ₹9.68 | — | — | — | **Price unavailable — previous quote stale** |
+| MORARJEE | 734 | ₹6.81 | — | — | — | **Price unavailable — previous quote stale** |
 | NAGAFERT | 3267 | ₹1.53 | — | — | — | **Price unavailable — previous quote stale** |
 | RAJVIR | 959 | ₹5.21 | — | — | — | **Price unavailable — previous quote stale** |
 | SETUINFRA | 11363 | ₹0.44 | — | — | — | **Price unavailable — previous quote stale** |
-| V2RETAIL | 33 | ₹151.45 | ₹117.87 | 2027-01-01 | ₹-1,108.14 | Verified |
+| V2RETAIL | 33 | ₹151.45 | — | — | — | **Price unavailable — previous quote stale** |
 
 ## Previous fully processed ledger (historical)
 
@@ -40,29 +40,29 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
-| AIRAN | Yes | No | ₹11.45 | Verified |
-| SERVOTECH | Yes | No | ₹52.61 | Verified |
-| VARDMNPOLY | Yes | No | ₹3.87 | Verified |
-| BLUECHIP | Yes | No | ₹1.17 | Verified |
-| PARSVNATH | Yes | No | ₹1.75 | Verified |
-| HDIL | Yes | No | ₹1.57 | Verified |
-| IMPEXFERRO | Yes | No | ₹4.09 | Verified |
-| HAMPTON | Yes | No | ₹5.00 | Verified |
-| LEXUS | Yes | No | ₹6.16 | Verified |
-| MCLOUD | Yes | No | ₹14.99 | Verified |
-| SUNSHINE | Yes | No | ₹231.95 | Verified |
-| RATNAVEER | Yes | No | ₹205.96 | Verified |
-| COMSYN | Yes | No | ₹98.47 | Verified |
-| CEREBRAINT | Yes | No | — | No exact NSE equity token found in instrument master for CEREBRAINT |
-| INDOTHAI | Yes | No | ₹18.86 | Verified |
-| V2RETAIL | No | Yes | ₹117.87 | Verified |
-| RAJVIR | No | Yes | — | No exact NSE equity token found in instrument master for RAJVIR |
-| SETUINFRA | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for SETUINFRA on 2027-01-01; got 0 |
-| FCONSUMER | No | Yes | — | No exact NSE equity token found in instrument master for FCONSUMER |
-| DIL | No | Yes | — | Expected exactly one valid NSE ONE_DAY bar for DIL on 2027-01-01; got 0 |
-| MORARJEE | No | Yes | ₹4.10 | Verified |
-| GENSOL | No | Yes | ₹8.64 | Verified |
-| NAGAFERT | No | Yes | — | No exact NSE equity token found in instrument master for NAGAFERT |
+| AIRAN | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| SERVOTECH | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| VARDMNPOLY | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| BLUECHIP | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| PARSVNATH | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| HDIL | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| IMPEXFERRO | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| HAMPTON | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| LEXUS | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| MCLOUD | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| SUNSHINE | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| RATNAVEER | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| COMSYN | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| CEREBRAINT | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| INDOTHAI | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| V2RETAIL | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| RAJVIR | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| SETUINFRA | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| FCONSUMER | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| DIL | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| MORARJEE | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| GENSOL | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
+| NAGAFERT | No | Yes | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 
 ---
 [Verified price audit](PRICE_CHECK.md) · [Latest scanner](SCANNER_SYMBOLS.md) · [Trade history](TRADE_HISTORY.md) · [GitHub Actions](../../actions) · [Graphical dashboard setup](README.md)
