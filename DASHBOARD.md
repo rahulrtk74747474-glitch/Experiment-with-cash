@@ -5,9 +5,9 @@
 ## Price-update status
 
 - **Angel One observed NSE session:** 2027-01-01
-- **Last attempted price check:** 2027-01-02T00:02:27.510674+05:30
-- **Prices independently verified:** 0/23
-- **Prices missing:** 23
+- **Last attempted price check:** 2027-01-02T00:20:11.301091+05:30
+- **Prices independently verified:** 0/24
+- **Prices missing:** 24
 - **Last successfully processed trade session:** 2026-10-14T02:00:59.959625+05:30
 - **Trade-processing status:** outside_market_window
 
@@ -40,6 +40,7 @@
 
 | Symbol | Scanner | Existing holding | Angel close ₹ | Status / reason |
 | --- | :---: | :---: | ---: | --- |
+| BOSCHLTD | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | AIRAN | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | SERVOTECH | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | VARDMNPOLY | Yes | No | — | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |

@@ -1,15 +1,25 @@
 {
   "status": "error",
   "session_date": "2027-01-01",
-  "checked_at": "2027-01-02T00:02:27.510674+05:30",
+  "checked_at": "2027-01-02T00:20:11.301091+05:30",
   "source": "Angel One SmartAPI NSE ONE_DAY only",
   "counts": {
-    "total": 23,
+    "total": 24,
     "verified": 0,
-    "missing": 23
+    "missing": 24
   },
   "note": "Daily close is a bar value, not an executable price at the candle timestamp.",
   "rows": [
+    {
+      "symbol": "BOSCHLTD",
+      "scanner_match": true,
+      "held_position": false,
+      "status": "missing",
+      "daily_close": null,
+      "source": null,
+      "candle_timestamp": null,
+      "error": "Angel One connection failed; check secrets, network/IP permission or SmartAPI service"
+    },
     {
       "symbol": "AIRAN",
       "scanner_match": true,

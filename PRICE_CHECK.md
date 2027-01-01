@@ -3,14 +3,15 @@
 [Active Trades](ACTIVE_TRADES.md) · [Chartink Scanner](SCANNER_SYMBOLS.md) · [Workflow](.github/workflows/vertex-paper-trading.yml)
 
 **NSE session:** 2027-01-01  
-**Checked at (IST):** 02 Jan 2027 12:02 AM  
+**Checked at (IST):** 02 Jan 2027 12:20 AM  
 **Status:** error  
-**Verified:** 0/23  
+**Verified:** 0/24  
 
 Chartink supplies stock symbols only. Prices below are Angel One daily candle closes, not an assumption that an order executed at that exact price.
 
 | Symbol | Scanner? | Held? | Angel daily close ₹ | Candle date/time | Status | Error |
 | --- | :---: | :---: | ---: | --- | --- | --- |
+| BOSCHLTD | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | AIRAN | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | SERVOTECH | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |
 | VARDMNPOLY | Yes | No | — | — | missing | Angel One connection failed; check secrets, network/IP permission or SmartAPI service |

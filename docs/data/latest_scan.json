@@ -1,9 +1,16 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2027-01-02T00:02:27.510674+05:30",
-  "count": 15,
+  "fetched_at": "2027-01-02T00:20:11.301091+05:30",
+  "count": 16,
   "rows": [
+    {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "close": 2880.0,
+      "change_pct": 0.88,
+      "volume": 862209.0
+    },
     {
       "symbol": "AIRAN",
       "name": "Airan Ltd",
@@ -111,6 +118,7 @@
     }
   ],
   "symbols": [
+    "BOSCHLTD",
     "AIRAN",
     "SERVOTECH",
     "VARDMNPOLY",
