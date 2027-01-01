@@ -1,171 +1,131 @@
 {
   "status": "success",
   "source": "https://chartink.com/screener/vertex-signal-lue-line",
-  "fetched_at": "2027-01-01T00:30:11.613608+05:30",
-  "count": 20,
+  "fetched_at": "2027-01-01T23:50:53.030434+05:30",
+  "count": 15,
   "rows": [
     {
-      "symbol": "BOSCHLTD",
-      "name": "Bosch Limited",
-      "close": 2855.0,
-      "change_pct": 1.78,
-      "volume": 1035475.0
+      "symbol": "AIRAN",
+      "name": "Airan Ltd",
+      "close": 11.36,
+      "change_pct": -0.35,
+      "volume": 75238.0
     },
     {
-      "symbol": "ESSARSHPNG",
-      "name": "Essar Shipping Limited",
-      "close": 13.62,
-      "change_pct": 0.15,
-      "volume": 123564.0
-    },
-    {
-      "symbol": "RAMCOCEM",
-      "name": "The Ramco Cements Limited",
-      "close": 681.85,
-      "change_pct": 0.0,
-      "volume": 570545.0
-    },
-    {
-      "symbol": "NAVKARCORP",
-      "name": "Navkar Corporation Limited",
-      "close": 76.32,
-      "change_pct": 0.0,
-      "volume": 216296.0
-    },
-    {
-      "symbol": "FEL",
-      "name": "Future Enterprises Limited",
-      "close": 0.27,
-      "change_pct": 0.0,
-      "volume": 161748.0
-    },
-    {
-      "symbol": "GULPOLY",
-      "name": "Gulshan Polyols Limited",
-      "close": 132.36,
-      "change_pct": -0.36,
-      "volume": 54939.0
-    },
-    {
-      "symbol": "ELLEN",
-      "name": "ELLEN",
-      "close": 224.55,
-      "change_pct": -0.88,
-      "volume": 238497.0
-    },
-    {
-      "symbol": "SALASAR",
-      "name": "Salasar Techno Engineering Ltd",
-      "close": 3.97,
+      "symbol": "SERVOTECH",
+      "name": "Servotech Power Systems Ltd",
+      "close": 52.61,
       "change_pct": -1.24,
-      "volume": 2454516.0
+      "volume": 512256.0
     },
     {
-      "symbol": "KPIGREEN",
-      "name": "KPI Green Energy Ltd",
-      "close": 255.15,
-      "change_pct": -1.3,
-      "volume": 842626.0
+      "symbol": "VARDMNPOLY",
+      "name": "Vardhman Polytex Limited",
+      "close": 3.85,
+      "change_pct": -1.28,
+      "volume": 208986.0
     },
     {
-      "symbol": "HIRECT",
-      "name": "Hind Rectifiers Limited",
-      "close": 550.15,
-      "change_pct": -1.4,
-      "volume": 153380.0
+      "symbol": "BLUECHIP",
+      "name": "Blue Chip India Limited",
+      "close": 1.17,
+      "change_pct": -1.68,
+      "volume": 1379.0
     },
     {
       "symbol": "PARSVNATH",
       "name": "Parsvnath Developers Limited",
-      "close": 1.78,
-      "change_pct": -1.66,
-      "volume": 40020.0
+      "close": 1.75,
+      "change_pct": -1.69,
+      "volume": 141055.0
     },
     {
-      "symbol": "OSIAHYPER",
-      "name": "Osia Hyper Retail Ltd",
-      "close": 1.12,
-      "change_pct": -1.75,
-      "volume": 28121.0
-    },
-    {
-      "symbol": "GVKPIL",
-      "name": "Gvk Power & Infrastructure Limited",
-      "close": 1.65,
-      "change_pct": -1.79,
-      "volume": 473056.0
+      "symbol": "HDIL",
+      "name": "Housing Development And Infrastructure Limited",
+      "close": 1.57,
+      "change_pct": -1.88,
+      "volume": 33881.0
     },
     {
       "symbol": "IMPEXFERRO",
       "name": "Impex Ferro Tech Limited",
-      "close": 4.17,
-      "change_pct": -1.88,
-      "volume": 152347.0
+      "close": 4.09,
+      "change_pct": -1.92,
+      "volume": 1106.0
     },
     {
-      "symbol": "RELINFRA",
-      "name": "Reliance Infrastructure Limited",
-      "close": 49.48,
-      "change_pct": -1.98,
-      "volume": 127043.0
+      "symbol": "HAMPTON",
+      "name": "Hampton Sky Realty Ltd",
+      "close": 4.99,
+      "change_pct": -3.67,
+      "volume": 25565.0
     },
     {
-      "symbol": "GENCON",
-      "name": "Generic Engineering Construction & Projects Ltd",
-      "close": 12.39,
-      "change_pct": -2.21,
-      "volume": 233388.0
-    },
-    {
-      "symbol": "NARMADA",
-      "name": "Narmada Agrobase Ltd",
+      "symbol": "LEXUS",
+      "name": "Lexus Granito (India) Ltd",
       "close": 6.17,
-      "change_pct": -2.83,
-      "volume": 292453.0
+      "change_pct": -4.49,
+      "volume": 94271.0
     },
     {
-      "symbol": "FOODLINK",
-      "name": "Foodlink F&B Holdings (India) Ltd",
-      "close": 140.53,
-      "change_pct": -3.1,
-      "volume": 316340.0
+      "symbol": "MCLOUD",
+      "name": "Magellanic Cloud Ltd",
+      "close": 14.99,
+      "change_pct": -4.52,
+      "volume": 12699680.0
     },
     {
-      "symbol": "AIRAN",
-      "name": "Airan Ltd",
-      "close": 11.4,
-      "change_pct": -3.47,
-      "volume": 113829.0
+      "symbol": "SUNSHINE",
+      "name": "SUNSHINE",
+      "close": 231.95,
+      "change_pct": -5.0,
+      "volume": 6958.0
     },
     {
-      "symbol": "WAAREERTL",
-      "name": "Waaree Renewables Technologies Ltd",
-      "close": 545.05,
-      "change_pct": -3.49,
-      "volume": 508476.0
+      "symbol": "RATNAVEER",
+      "name": "Ratnaveer Precision Engineering Ltd",
+      "close": 205.96,
+      "change_pct": -5.0,
+      "volume": 109464.0
+    },
+    {
+      "symbol": "COMSYN",
+      "name": "Commercial Syn Bags Ltd",
+      "close": 98.47,
+      "change_pct": -5.0,
+      "volume": 24422.0
+    },
+    {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "close": 1.52,
+      "change_pct": -5.0,
+      "volume": 133985.0
+    },
+    {
+      "symbol": "INDOTHAI",
+      "name": "Indo Thai Securities Limited",
+      "close": 18.75,
+      "change_pct": -5.54,
+      "volume": 786445.0
     }
   ],
   "symbols": [
-    "BOSCHLTD",
-    "ESSARSHPNG",
-    "RAMCOCEM",
-    "NAVKARCORP",
-    "FEL",
-    "GULPOLY",
-    "ELLEN",
-    "SALASAR",
-    "KPIGREEN",
-    "HIRECT",
-    "PARSVNATH",
-    "OSIAHYPER",
-    "GVKPIL",
-    "IMPEXFERRO",
-    "RELINFRA",
-    "GENCON",
-    "NARMADA",
-    "FOODLINK",
     "AIRAN",
-    "WAAREERTL"
+    "SERVOTECH",
+    "VARDMNPOLY",
+    "BLUECHIP",
+    "PARSVNATH",
+    "HDIL",
+    "IMPEXFERRO",
+    "HAMPTON",
+    "LEXUS",
+    "MCLOUD",
+    "SUNSHINE",
+    "RATNAVEER",
+    "COMSYN",
+    "CEREBRAINT",
+    "INDOTHAI"
   ],
   "message": "Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.",
   "is_verified_live_scan": true

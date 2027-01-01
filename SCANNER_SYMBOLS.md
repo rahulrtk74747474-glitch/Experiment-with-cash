@@ -3,29 +3,24 @@
 [Active Trades](ACTIVE_TRADES.md) · [Trade History](TRADE_HISTORY.md) · [Actions](../../actions)
 
 **Status:** success  
-**Last fetch:** 01 Jan 2027 12:30 AM IST  
-**Symbols:** 20  
+**Last fetch:** 01 Jan 2027 11:50 PM IST  
+**Symbols:** 15  
 **Message:** Chartink scan verified; paper entry/exit prices from Angel One NSE ONE_DAY only.
 
 | # | Symbol | Stock | Scanner close ₹ | % Change | Volume |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | BOSCHLTD | Bosch Limited | 2855.0 | 1.78 | 1035475.0 |
-| 2 | ESSARSHPNG | Essar Shipping Limited | 13.62 | 0.15 | 123564.0 |
-| 3 | RAMCOCEM | The Ramco Cements Limited | 681.85 | 0.0 | 570545.0 |
-| 4 | NAVKARCORP | Navkar Corporation Limited | 76.32 | 0.0 | 216296.0 |
-| 5 | FEL | Future Enterprises Limited | 0.27 | 0.0 | 161748.0 |
-| 6 | GULPOLY | Gulshan Polyols Limited | 132.36 | -0.36 | 54939.0 |
-| 7 | ELLEN | ELLEN | 224.55 | -0.88 | 238497.0 |
-| 8 | SALASAR | Salasar Techno Engineering Ltd | 3.97 | -1.24 | 2454516.0 |
-| 9 | KPIGREEN | KPI Green Energy Ltd | 255.15 | -1.3 | 842626.0 |
-| 10 | HIRECT | Hind Rectifiers Limited | 550.15 | -1.4 | 153380.0 |
-| 11 | PARSVNATH | Parsvnath Developers Limited | 1.78 | -1.66 | 40020.0 |
-| 12 | OSIAHYPER | Osia Hyper Retail Ltd | 1.12 | -1.75 | 28121.0 |
-| 13 | GVKPIL | Gvk Power & Infrastructure Limited | 1.65 | -1.79 | 473056.0 |
-| 14 | IMPEXFERRO | Impex Ferro Tech Limited | 4.17 | -1.88 | 152347.0 |
-| 15 | RELINFRA | Reliance Infrastructure Limited | 49.48 | -1.98 | 127043.0 |
-| 16 | GENCON | Generic Engineering Construction & Projects Ltd | 12.39 | -2.21 | 233388.0 |
-| 17 | NARMADA | Narmada Agrobase Ltd | 6.17 | -2.83 | 292453.0 |
-| 18 | FOODLINK | Foodlink F&B Holdings (India) Ltd | 140.53 | -3.1 | 316340.0 |
-| 19 | AIRAN | Airan Ltd | 11.4 | -3.47 | 113829.0 |
-| 20 | WAAREERTL | Waaree Renewables Technologies Ltd | 545.05 | -3.49 | 508476.0 |
+| 1 | AIRAN | Airan Ltd | 11.36 | -0.35 | 75238.0 |
+| 2 | SERVOTECH | Servotech Power Systems Ltd | 52.61 | -1.24 | 512256.0 |
+| 3 | VARDMNPOLY | Vardhman Polytex Limited | 3.85 | -1.28 | 208986.0 |
+| 4 | BLUECHIP | Blue Chip India Limited | 1.17 | -1.68 | 1379.0 |
+| 5 | PARSVNATH | Parsvnath Developers Limited | 1.75 | -1.69 | 141055.0 |
+| 6 | HDIL | Housing Development And Infrastructure Limited | 1.57 | -1.88 | 33881.0 |
+| 7 | IMPEXFERRO | Impex Ferro Tech Limited | 4.09 | -1.92 | 1106.0 |
+| 8 | HAMPTON | Hampton Sky Realty Ltd | 4.99 | -3.67 | 25565.0 |
+| 9 | LEXUS | Lexus Granito (India) Ltd | 6.17 | -4.49 | 94271.0 |
+| 10 | MCLOUD | Magellanic Cloud Ltd | 14.99 | -4.52 | 12699680.0 |
+| 11 | SUNSHINE | SUNSHINE | 231.95 | -5.0 | 6958.0 |
+| 12 | RATNAVEER | Ratnaveer Precision Engineering Ltd | 205.96 | -5.0 | 109464.0 |
+| 13 | COMSYN | Commercial Syn Bags Ltd | 98.47 | -5.0 | 24422.0 |
+| 14 | CEREBRAINT | Cerebra Integrated Technologies Limited | 1.52 | -5.0 | 133985.0 |
+| 15 | INDOTHAI | Indo Thai Securities Limited | 18.75 | -5.54 | 786445.0 |
