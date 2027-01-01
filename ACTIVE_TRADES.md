@@ -5,7 +5,7 @@
 > **PAPER TRADES ONLY — NOT LIVE ORDERS**
 
 **System status:** outside_market_window  
-**Last attempt (IST):** 02 Jan 2027 12:20 AM  
+**Last attempt (IST):** 02 Jan 2027 12:31 AM  
 **Last successful run (IST):** 14 Oct 2026 02:00 AM  
 **Note:** Read-only Angel ONE_DAY price check: 0/24 successful for 2027-01-01; paper trades not processed outside 15:45–18:00 IST.
 
